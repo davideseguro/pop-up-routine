@@ -1,0 +1,47 @@
+{
+  "scraped_at": null,
+  "classified_at": "2026-11-18",
+  "source_url": null,
+  "model": "claude-sonnet-4-6",
+  "threshold": 55,
+  "count": 3,
+  "recommendations_count": 2,
+  "events": [
+    {
+      "name": "SO TECHFORUM 2026\n4. Dezember 2026",
+      "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/so-techforum",
+      "raw_text": "Tagung/Kongress\nSO TECHFORUM 2026\n4. Dezember 2026\nDer Technologieanlass im Kanton Solothurn\nDatum\n4.12.2026, 10:00–16:00 Uhr\nDurchführungsort\nOlten",
+      "date": "4.12.2026",
+      "location": "Olten",
+      "match_score": 82,
+      "category": "Tagung/Konferenz",
+      "reason": "Regionaler Technologieanlass im Tagungsformat, der typischerweise Networking zwischen Forschung, Industrie und weiteren Akteuren ermöglicht und damit das harte Kriterium erfüllt.",
+      "is_series": true,
+      "is_recommendation": true
+    },
+    {
+      "name": "Forschungsseminar: Vortrag von Dr. Aurélien Bigot",
+      "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/von-nikotin-bis-zu-spinnenpeptiden",
+      "raw_text": "Workshop/Seminar\nForschungsseminar: Vortrag von Dr. Aurélien Bigot\nVon Nikotin bis zu Spinnenpeptiden: Eine gemeinsame Forschungsreise, die auf den nikotinischen Rezeptor von Insekten abzielt und sowohl kleinmolekulare Wirkstoffe als auch Peptide einbezieht - Dr. Aurélien Bigot, Syngenta Biologicals, Leiter des Bereichs Neue Technologien, Forschung im Bereich Bioprodukte\nDatum\n16.12.2026, 12:30–13:15 Uhr\nDurchführungsort\nHörsaal 02.S.21, Campus Muttenz",
+      "date": "16.12.2026",
+      "location": "Muttenz",
+      "match_score": 62,
+      "category": "Forschung",
+      "reason": "Forschungsseminar mit externem Industriegast (Syngenta) ermöglicht Wissensaustausch zwischen Forschenden und Industrie, erfüllt damit das harte Networking-Kriterium, auch wenn das Thema Biopestizide/Peptide nicht direkt den bevorzugten Themenfeldern entspricht.",
+      "is_series": true,
+      "is_recommendation": true
+    },
+    {
+      "name": "Kontakttag 2027 - Life Sciences Career Event",
+      "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/kontakttag-2027",
+      "raw_text": "Ausstellung/Präsentation\nKontakttag 2027 - Life Sciences Career Event\nUnternehmen und Studierende im direkten Austausch!\nDatum\n27.10.2027, 17:00–19:00 Uhr\nDurchführungsort\nAula, FHNW Campus Muttenz",
+      "date": "27.10.2027",
+      "location": "Muttenz",
+      "match_score": 20,
+      "category": "Bildung",
+      "reason": "Karriere-Messe primär für Studierende und Unternehmen im Life-Sciences-Bereich, kein Forschungs-Networking zwischen Forschenden, Industrie und weiteren Akteuren.",
+      "is_series": true,
+      "is_recommendation": false
+    }
+  ]
+}

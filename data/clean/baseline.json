@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-11",
+  "scraped_at": "2026-11-18",
   "source_url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle",
-  "count": 101,
+  "count": 86,
   "events": [
     {
       "name": "Zu Hauptinhalt springen",
@@ -67,104 +67,6 @@
       "location": "Basel"
     },
     {
-      "name": "Ausstellung ‹TRANSFORMATION›",
-      "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/ausstellung-transformation",
-      "raw_text": "Ausstellung/Präsentation\nAusstellung ‹TRANSFORMATION›\nMit einer Ausstellung im Domushaus EG gibt das Institut Architektur FHNW einen Einblick in die prozesshafte Auseinandersetzung mit dem Wandel innerhalb bestehender Strukturen.\nDatum\n28.10.2026–12.11.2026\nDurchführungsort\nDomushaus EG, Basel",
-      "date": "28.10.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "aiHealth 2026",
-      "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/aihealth",
-      "raw_text": "Tagung/Kongress\naiHealth 2026\nDie 3. internationale Jahreskonferenz über künstliche Intelligenz im Gesundheitswesen findet statt!\nDatum\n10.11.2026–11.11.2026, 08:00–13:00 Uhr\nDurchführungsort\nFHNW Muttenz, Aula",
-      "date": "10.11.2026",
-      "location": "Muttenz"
-    },
-    {
-      "name": "Forschungsseminar: Vortrag von Prof. Dr. Juliane Moritz",
-      "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/keramische-werkstoffe-fuer-funktionale-und-biomedizinische-anwendungen",
-      "raw_text": "Workshop/Seminar\nForschungsseminar: Vortrag von Prof. Dr. Juliane Moritz\nKeramische Werkstoffe für funktionale und biomedizinische Anwendungen - Prof. Dr. Juliane Moritz, Dozentin für metallische und keramische Werkstoffe, Institut für Produkt- und Produktionsengineering, Hochschule für Technik und Umwelt FHNW\nDatum\n11.11.2026, 12:30–13:15 Uhr\nDurchführungsort\nHörsaal 02.S.21, Campus Muttenz",
-      "date": "11.11.2026",
-      "location": "Muttenz"
-    },
-    {
-      "name": "KommSchau26",
-      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/kommschau26",
-      "raw_text": "Tagung/Kongress\nKommSchau26\nDie KommSchau ist ein Weiterbildungsangebot der Beratungsstelle Digitale Medien in Schule und Unterricht – imedias des Instituts Weiterbildung und Beratung in Kooperation mit dem Departement Bildung, Kultur und Sport des Kantons Aargau und dem Volksschulamt des Kantons Solothurn.\nDatum\n11.11.2026, 13:15–18:00 Uhr\nDurchführungsort\nBrugg-Windisch",
-      "date": "11.11.2026",
-      "location": "Brugg-Windisch"
-    },
-    {
-      "name": "Symposium zu alternativen Narrativen der Klimakrise aus künstlerischer Sicht",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/symposium-zu-alternativen-narrativen-der-klimakrise-aus-kuenstlerischer-sicht",
-      "raw_text": "Anderes\nSymposium zu alternativen Narrativen der Klimakrise aus künstlerischer Sicht\nMit dem Symposium «Climate Literacies and Forms of Repair» lädt die HGK Basel am 11. November 2026 zur Diskussion neuer künstlerischer Narrative der Klimakrise ein – mit Forscher:innen aus den Bereichen Geografie, Anthropologie und Klimawissenschaft.\nDatum\n11.11.2026, 14:00–15:30 Uhr\nDurchführungsort\nHGK Basel, Studiokino (D 0.01)",
-      "date": "11.11.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Learning cultures – wie wir lernen, sinnvoll zu lernen!",
-      "url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/new-work-konkret/learning-cultures",
-      "raw_text": "Ringvorlesung\nLearning cultures – wie wir lernen, sinnvoll zu lernen!\nDigitalisierung, Flexibilisierung und lebenslanges Lernen prägen neue Lernkulturen – und eröffnen Wege, Lernen sinnvoll und wirksam zu gestalten.\nDatum\n11.11.2026, 17:15–18:15 Uhr\nDurchführungsort\nBasel",
-      "date": "11.11.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Lecture Series IDCE: Kristin Irion & Yvonne Schneider – Bivgrafik (Zürich)",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/lecture-series-idce-kristin-irion-und-yvonne-schneider-bivgrafik-zuerich",
-      "raw_text": "Ringvorlesung\nLecture Series IDCE: Kristin Irion & Yvonne Schneider – Bivgrafik (Zürich)\nIm Rahmen der aktuellen Lecture Series des Institute Digital Communication Environments (IDCE) der HGK Basel bieten am 11. November 2026 Kristin Irion und Yvonne Schneider spannende Einblicke in die Arbeitsprozesse ihres Studios Bivgrafik.\nDatum\n11.11.2026, 17:15–18:45 Uhr\nDurchführungsort\nHGK Basel, Aula",
-      "date": "11.11.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Art in Conflict: Einblicke in ein Theaterprojekt zum Thema Krieg und Krise",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/art-in-conflict-einblicke-in-ein-theaterprojekt-zum-thema-krieg-und-krise",
-      "raw_text": "Anderes\nArt in Conflict: Einblicke in ein Theaterprojekt zum Thema Krieg und Krise\nIn der von der Mediathek der HGK Basel mitveranstalteten Gesprächsreihe «Art in Conflict» diskutieren am 11. November 2026 die Theater- und Filmemacher Simon Labhart und Markus Strobl sowie Jugendliche eines Theaterprojekts zum Thema Krieg und Krise.\nDatum\n11.11.2026, 17:30–19:00 Uhr\nDurchführungsort\nGesssnerallee, Zürich / online",
-      "date": "11.11.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Female Founder Event\n11. November 2026",
-      "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/female-founder-event",
-      "raw_text": "Anderes\nFemale Founder Event\n11. November 2026\nInspiration für angehende Gründerinnen\nDatum\n11.11.2026, 18:00–21:00 Uhr\nDurchführungsort\nBasel",
-      "date": "11.11.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Vortrag «Ein Haus ...»",
-      "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/vortrag-ein-haus-11-11-2026",
-      "raw_text": "Vortrag «Ein Haus ...»\n‹Villa Ruba, Arnhem, The Netherlands, 2024› | Dyvik Kahlen, Porto und Palma de Mallorca\nDatum\n11.11.2026, 19:00–Open End\nDurchführungsort\nBasel",
-      "date": "11.11.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "10. Oltner Verschuldungstage",
-      "url": "https://www.fhnw.ch/de/soziale-arbeit/aktuelles/veranstaltungen/alle/10-oltner-verschuldungstage",
-      "raw_text": "Tagung/Kongress\n10. Oltner Verschuldungstage\nDie Fachtagung zum Thema «Verschuldung und Gesundheit» findet am 12. und 13. November 2026 in Olten statt.\nDatum\n12.11.2026–13.11.2026, 08:30–16:30 Uhr\nDurchführungsort\nOlten",
-      "date": "12.11.2026",
-      "location": "Olten"
-    },
-    {
-      "name": "The Question of Class: Herbstsymposium des Institute Art Gender Nature (IAGN) der HGK Basel",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/the-question-of-class-herbstsymposium-des-institute-art-gender-nature-iagn-der-hgk-basel",
-      "raw_text": "Tagung/Kongress\nThe Question of Class: Herbstsymposium des Institute Art Gender Nature (IAGN) der HGK Basel\nAm 12./13. November 2026 findet unter dem Titel «The Question of Class: Art Labor and Class Erasure» das Herbstsymposium des Institute Art Gender Nature (IAGN) der HGK Basel statt, das Fragen zu Klasse und Ungleichheit in der Kunst diskutiert.\nDatum\n12.11.2026–13.11.2026\nDurchführungsort\nHGK Basel, Aula D 1.04 / online",
-      "date": "12.11.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Bibliothek FHNW. Im Fokus.\nOpen Educational Resources (OER) in der Hochschullehre: Was funktioniert, was fehlt?",
-      "url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle/bibliothek-fhnw-im-fokus",
-      "raw_text": "Anderes\nBibliothek FHNW. Im Fokus.\nOpen Educational Resources (OER) in der Hochschullehre: Was funktioniert, was fehlt?\nSie möchten Ihre Recherche effektiv gestalten, schnell und einfach Literatur zitieren oder KI-Tools für Ihr Studium oder den Arbeitsalltag nutzen?\nDatum\n12.11.2026, 12:15–12:45 Uhr\nDurchführungsort\nOnline",
-      "date": "12.11.2026",
-      "location": "Online"
-    },
-    {
-      "name": "Beethoven-Akademie VII: Schiller und Beethoven\nVortrag von Wolfgang Lukas (Wuppertal): \"Zwischen Theodizee und Revolution. Schillers 'An die Freude' im Kontext der Spätaufklärung\"",
-      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/beethoven-akademie-vii",
-      "raw_text": "Workshop/Seminar\nBeethoven-Akademie VII: Schiller und Beethoven\nVortrag von Wolfgang Lukas (Wuppertal): \"Zwischen Theodizee und Revolution. Schillers 'An die Freude' im Kontext der Spätaufklärung\"\n12. November 2026, Vortrag und Präsentationen. Mit Wolfgang Lukas und Martin Kirnbauer.\nDatum\n12.11.2026, 17:00–18:00 Uhr\nDurchführungsort\nMusikmuseum Basel",
-      "date": "12.11.2026",
-      "location": "Basel"
-    },
-    {
       "name": "Erinnerungsraum: Szenografische Anregungen aus der Kindheit",
       "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/erinnerungsraum-szenografische-anregungen-aus-der-kindheit",
       "raw_text": "Ausstellung/Präsentation\nErinnerungsraum: Szenografische Anregungen aus der Kindheit\nStudierende aus dem ersten Semester des Bachelor-Studiengangs Innenarchitektur und Szenografie an der HGK Basel präsentieren vom 13. bis 19. November 2026 im CIVIC der HGK Basel ihre szenografischen Auseinandersetzungen mit Räumen ihrer Kindheit.\nDatum\n13.11.2026–19.11.2026\nDurchführungsort\nHGK Basel, CIVIC",
@@ -177,48 +79,6 @@
       "raw_text": "Ausstellung/Präsentation\nWheels: Golnaz Hosseini im Ausstellungsraum «der TANK» der HGK Basel\nDas Institute Art Gender Nature (IAGN) präsentiert vom 13. bis 22. November 2026 im Ausstellungsraum «der TANK» der HGK Basel die Ausstellung «Wheels» mit Gemälden von Golnaz Hosseini, die von unkontrollierbaren Kräften handeln.\nDatum\n13.11.2026–22.11.2026\nDurchführungsort\nHGK Basel, «der TANK»",
       "date": "13.11.2026",
       "location": "Basel"
-    },
-    {
-      "name": "Push Talks: Eine Initiative von Studierenden des Institute Digital Communication Environments (IDCE)\nPush Talk: Samira Schneuwly",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/push-talks-eine-initiative-von-studierenden-des-institute-digital-communication-environments-idce",
-      "raw_text": "Anderes\nPush Talks: Eine Initiative von Studierenden des Institute Digital Communication Environments (IDCE)\nPush Talk: Samira Schneuwly\nDie von Studierenden aus dem Bachelor-Studiengang Visuelle Kommunikation und digitale Räume der HGK Basel organisierten Push Talks bieten Einblicke in das aktuelle Schaffen von Grafikdesignagenturen und Kreativschaffenden.\nDatum\n13.11.2026, 17:00–18:30 Uhr\nDurchführungsort\nHGK Basel, Raum D 5.06",
-      "date": "13.11.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Radiobus an der Schweizer Erzählnacht 2026",
-      "url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle/radiobus",
-      "raw_text": "Anderes\nRadiobus an der Schweizer Erzählnacht 2026\nErfinde Geschichten aus ungewohnter Perspektive und erzähle sie während der Schweizer Erzählnacht live im Radiobus.\nDatum\n13.11.2026, 18:00–21:00 Uhr\nDurchführungsort\nMuttenz",
-      "date": "13.11.2026",
-      "location": "Muttenz"
-    },
-    {
-      "name": "Schweizer Erzählnacht 2026: «Stimmen»\nin der Lounge, Campus Muttenz, 12. Stock",
-      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/zwischen-leben-monica-cantieni",
-      "raw_text": "Anderes\nSchweizer Erzählnacht 2026: «Stimmen»\nin der Lounge, Campus Muttenz, 12. Stock\n«Zwischen Leben», weitergeschrieben – ein Abend mit Monica Cantieni und Studierenden\nDatum\n13.11.2026, 18:00–20:00 Uhr\nDurchführungsort\nMuttenz",
-      "date": "13.11.2026",
-      "location": "Muttenz"
-    },
-    {
-      "name": "Abschlusskolloquium «MAS FHNW Digitales Bauen»",
-      "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/abschlusskolloquium-mas-fhnw-digitales-bauen",
-      "raw_text": "Ausstellung/Präsentation\nAbschlusskolloquium «MAS FHNW Digitales Bauen»\nBereits zum zwölften Mal treten die Absolvierenden zum Abschlusskolloquium des «MAS FHNW Digitales Bauen» an. In diesem Rahmen geht ihrem präsentieien die Theslinge ihre Abschlussarbeiten vor Fachexpert*innen und einer interessierte Öffentlichkeit. Wir laden Sie herzlich dazu ein, die spannenden Präsentationen über die verschiedenen MAS Thesen zu besuchen.\nDatum\n16.11.2026, 08:30–14:30 Uhr\nDurchführungsort\nRaum 6.4D51",
-      "date": "16.11.2026",
-      "location": ""
-    },
-    {
-      "name": "Terrain 091: Julia Allerstorfer-Hertel über postkoloniale Perspektiven in der Kunstgeschichte",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/terrain-091-julia-allerstorfer-hertel-ueber-postkoloniale-perspektiven-in-der-kunstgeschichte",
-      "raw_text": "Anderes\nTerrain 091: Julia Allerstorfer-Hertel über postkoloniale Perspektiven in der Kunstgeschichte\nIm Rahmen der 91. Ausgabe von Terrain, dem Veranstaltungsformat des Institute Arts and Design Education (IADE) der HGK Basel, referiert am 16. November 2026 Julia Allerstorfer-Hertel über post- und dekoloniale Perspektiven in der Kunstgeschichte.\nDatum\n16.11.2026, 18:15–19:45 Uhr\nDurchführungsort\nonline",
-      "date": "16.11.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Diversität in Umbruchzeiten: Wie verändern sich Schule und Bildung aktuell?\nPodiumsgespräch",
-      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/diversitaet-in-umbruchzeiten",
-      "raw_text": "Anderes\nDiversität in Umbruchzeiten: Wie verändern sich Schule und Bildung aktuell?\nPodiumsgespräch\nEin Anlass der Gesprächsreihe Diversität.Bildung.Profession\nDatum\n17.11.2026, 18:00–20:00 Uhr\nDurchführungsort\nOlten",
-      "date": "17.11.2026",
-      "location": "Olten"
     },
     {
       "name": "Fördermöglichkeiten in den Life Sciences",
@@ -256,9 +116,16 @@
       "location": "Muttenz"
     },
     {
-      "name": "Beethoven-Akademie VIII: Beethovens Lieder\nProbe des Focus Beethoven Projektchors mit Input von Thomas Seedorf",
+      "name": "Bibliothek FHNW. Im Fokus.\nKI HOT TOPIC @ FHNW: AI-Assisted Search",
+      "url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle/bibliothek-fhnw-im-fokus",
+      "raw_text": "Anderes\nBibliothek FHNW. Im Fokus.\nKI HOT TOPIC @ FHNW: AI-Assisted Search\nSie möchten Ihre Recherche effektiv gestalten, schnell und einfach Literatur zitieren oder KI-Tools für Ihr Studium oder den Arbeitsalltag nutzen?\nDatum\n19.11.2026, 12:15–12:45 Uhr\nDurchführungsort\nOnline",
+      "date": "19.11.2026",
+      "location": "Online"
+    },
+    {
+      "name": "Beethoven-Akademie VIII: Beethovens Lieder\nEinblicke in Vokaltechnik und Chorpraxis bei Beethoven, mit Thomas Seedorf",
       "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/beethoven-akademie-viii",
-      "raw_text": "Workshop/Seminar\nBeethoven-Akademie VIII: Beethovens Lieder\nProbe des Focus Beethoven Projektchors mit Input von Thomas Seedorf\n19. November 2026, Workshop zu Vokalpraxis im frühen 19. Jahrhundert und zu Beethovens Liedern. Mit Christian Hilz (Schola Cantorum Basiliensis) und Thomas Seedorf.\nDatum\n19.11.2026, 10:00–12:00 Uhr\nDurchführungsort\nNeuer Saal",
+      "raw_text": "Workshop/Seminar\nBeethoven-Akademie VIII: Beethovens Lieder\nEinblicke in Vokaltechnik und Chorpraxis bei Beethoven, mit Thomas Seedorf\n19. November 2026, Workshop zu Vokalpraxis im frühen 19. Jahrhundert und zu Beethovens Liedern. Mit Christian Hilz (Schola Cantorum Basiliensis) und Thomas Seedorf.\nDatum\n19.11.2026, 13:30–14:30 Uhr\nDurchführungsort\nLetzi, Raum 95-301",
       "date": "19.11.2026",
       "location": ""
     },
@@ -410,6 +277,13 @@
       "location": "Online"
     },
     {
+      "name": "Push Talks: Eine Initiative von Studierenden des Institute Digital Communication Environments (IDCE)\nPush Talk: Monica Müller",
+      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/push-talks-eine-initiative-von-studierenden-des-institute-digital-communication-environments-idce",
+      "raw_text": "Anderes\nPush Talks: Eine Initiative von Studierenden des Institute Digital Communication Environments (IDCE)\nPush Talk: Monica Müller\nDie von Studierenden aus dem Bachelor-Studiengang Visuelle Kommunikation und digitale Räume der HGK Basel organisierten Push Talks bieten Einblicke in das aktuelle Schaffen von Grafikdesignagenturen und Kreativschaffenden.\nDatum\n27.11.2026, 17:00–18:30 Uhr\nDurchführungsort\nHGK Basel, CIVIC",
+      "date": "27.11.2026",
+      "location": "Basel"
+    },
+    {
       "name": "Neurodiversität – verstehen, reflektieren, gestalten",
       "url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle/neurodiversitaet-verstehen-reflektieren-gestalten",
       "raw_text": "Neurodiversität – verstehen, reflektieren, gestalten\nWie inklusiv sind unsere Hochschulen für neurodivergente Menschen?\nDatum\n1.12.2026, 12:00–14:00 Uhr\nDurchführungsort\nFHNW Campus Olten, FHNW Campus Muttenz oder online",
@@ -487,6 +361,13 @@
       "location": "Basel"
     },
     {
+      "name": "SO TECHFORUM 2026\n4. Dezember 2026",
+      "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/so-techforum",
+      "raw_text": "Tagung/Kongress\nSO TECHFORUM 2026\n4. Dezember 2026\nDer Technologieanlass im Kanton Solothurn\nDatum\n4.12.2026, 10:00–16:00 Uhr\nDurchführungsort\nOlten",
+      "date": "4.12.2026",
+      "location": "Olten"
+    },
+    {
       "name": "Still sitzen\nStill sitzen",
       "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/still-sitzen",
       "raw_text": "Anderes\nStill sitzen\nStill sitzen\nDas Theaterlabor gewährt einen Einblick in seine künstlerische Recherche zur Königsdisziplin der Bewegung – dem Stillsitzen.\nDatum\n8.12.2026, 18:15–18:45 Uhr\nDurchführungsort\nBrugg-Windisch",
@@ -515,6 +396,13 @@
       "location": "Online"
     },
     {
+      "name": "Forschungsseminar: Vortrag von Dr. Aurélien Bigot",
+      "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/von-nikotin-bis-zu-spinnenpeptiden",
+      "raw_text": "Workshop/Seminar\nForschungsseminar: Vortrag von Dr. Aurélien Bigot\nVon Nikotin bis zu Spinnenpeptiden: Eine gemeinsame Forschungsreise, die auf den nikotinischen Rezeptor von Insekten abzielt und sowohl kleinmolekulare Wirkstoffe als auch Peptide einbezieht - Dr. Aurélien Bigot, Syngenta Biologicals, Leiter des Bereichs Neue Technologien, Forschung im Bereich Bioprodukte\nDatum\n16.12.2026, 12:30–13:15 Uhr\nDurchführungsort\nHörsaal 02.S.21, Campus Muttenz",
+      "date": "16.12.2026",
+      "location": "Muttenz"
+    },
+    {
       "name": "Building Vessels: IXDM Lab Days 2026 zu Solidarität und Transformation",
       "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/building-vessels-ixdm-lab-days-2026-zu-solidaritaet-und-transformation",
       "raw_text": "Tagung/Kongress\nBuilding Vessels: IXDM Lab Days 2026 zu Solidarität und Transformation\nDas HyperWerk und das Critical Media Lab am Institute Experimental Design and Media Cultures (IXDM) der HGK Basel laden am 16./17. Dezember 2026 zu den IXDM Lab Days unter dem Titel «Building Vessels – Halting Social Erosion» ein.\nDatum\n16.12.2026–17.12.2026\nDurchführungsort\nHGK Basel, Critical Media Lab",
@@ -536,9 +424,9 @@
       "location": "Muttenz"
     },
     {
-      "name": "WINGWOMEN Weihnachtsstammtisch\n18.12.2026",
+      "name": "WINGWOMEN Stammtisch\n18.12.2026",
       "url": "https://www.fhnw.ch/de/technik-umwelt/aktuelles/veranstaltungen/alle/wingwomen-stammtisch",
-      "raw_text": "Anderes\nWINGWOMEN Weihnachtsstammtisch\n18.12.2026\nFür alle Frauen im WIng-Studium, im Beruf oder mit Interesse am Studium. Treffen, austauschen, vernetzen.\nDatum\n18.12.2026, 18:15–Open End\nDurchführungsort\nCafeteria im Hallergebäude (1. Stock)",
+      "raw_text": "Anderes\nWINGWOMEN Stammtisch\n18.12.2026\nFür alle Frauen im WIng-Studium, im Beruf oder mit Interesse am Studium. Treffen, austauschen, vernetzen.\nDatum\n18.12.2026, 18:15–Open End\nDurchführungsort\nCafeteria im Hallergebäude (1. Stock)",
       "date": "18.12.2026",
       "location": ""
     },
@@ -634,9 +522,9 @@
       "location": "Brugg-Windisch"
     },
     {
-      "name": "IM2 Research Day 2027",
+      "name": "IM² Research Day 2027",
       "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/im2-research-day-2027",
-      "raw_text": "Ausstellung/Präsentation\nIM2 Research Day 2027\nEntdecken Sie die Zukunft der medizinischen Innovation\nDatum\n13.4.2027, 16:00–20:00 Uhr\nDurchführungsort\nAula, FHNW Campus Muttenz",
+      "raw_text": "Ausstellung/Präsentation\nIM² Research Day 2027\nEntdecken Sie die Zukunft der medizinischen Innovation\nDatum\n13.4.2027, 16:00–20:00 Uhr\nDurchführungsort\nAula, FHNW Campus Muttenz",
       "date": "13.4.2027",
       "location": "Muttenz"
     },
@@ -699,7 +587,7 @@
     {
       "name": "Society 5.0\nJuni 2027",
       "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/society-5-0",
-      "raw_text": "Tagung/Kongress\nSociety 5.0\nJuni 2027\nKonferenz die zeigt, wie Cyberraum und physischer Raum verschmelzen, um nachhaltige Lösungen zu schaffen.\nDatum\n6.6.2027–9.6.2027\nDurchführungsort\nBasel",
+      "raw_text": "Tagung/Kongress\nSociety 5.0\nJuni 2027\nWie gestalten wir eine digitale Zukunft, die den Menschen in den Mittelpunkt stellt?\nDatum\n6.6.2027–9.6.2027\nDurchführungsort\nBasel",
       "date": "6.6.2027",
       "location": "Basel"
     },
@@ -708,6 +596,13 @@
       "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/geomatik-summer-school",
       "raw_text": "Anderes\nGeomatik Summer School\nIn der Geomatik Summer School kannst du während drei Tagen erleben, was Geomatik ist und verschiedene Bereiche der Geomatik vertieft kennenlernen und ausprobieren.\nDatum\n11.8.2027–13.8.2027\nDurchführungsort\nMuttenz",
       "date": "11.8.2027",
+      "location": "Muttenz"
+    },
+    {
+      "name": "Kontakttag 2027 - Life Sciences Career Event",
+      "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/kontakttag-2027",
+      "raw_text": "Ausstellung/Präsentation\nKontakttag 2027 - Life Sciences Career Event\nUnternehmen und Studierende im direkten Austausch!\nDatum\n27.10.2027, 17:00–19:00 Uhr\nDurchführungsort\nAula, FHNW Campus Muttenz",
+      "date": "27.10.2027",
       "location": "Muttenz"
     }
   ]
