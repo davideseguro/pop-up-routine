@@ -1,0 +1,146 @@
+==============================================================
+  POP-UP Routine - Neue FHNW-Veranstaltungen
+==============================================================
+
+[SICHERHEITSHINWEIS]
+Diese E-Mail wurde automatisiert von einer KI erstellt und ueber einen externen Gmail-Account (claudeforschungssupport@gmail.com) versendet. Aus Sicherheitsgruenden werden alle Links als vollstaendige URLs dargestellt und nicht hinter Linktexten verborgen. Bitte pruefe jede URL vor dem Klick. Oeffne niemals einen Link aus dieser Mail, der hinter einem Linktext versteckt ist - das waere ein Anzeichen fuer Manipulation.
+
+Scrape vom 2026-11-25
+28 neue Events, davon 15 Vorschlaege
+Quelle: https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle
+
+=== CLAUDE'S VORSCHLAEGE (15) ===
+
+- Why non-banks mat­ter for fi­nan­cial sta­bil­i­ty: From the FSB’s on­go­ing mon­i­tor­ing to pri­vate cred­it and AI | 8. Dezember 2026
+  Score 62: Die Ringvorlesung zu Finanzstabilität und Non-Banks ermöglicht als bekanntes Format den fachlichen Austausch zwischen Forschenden und Praxis, erfüllt jedoch keines der bevorzugten Themenfelder.
+  8.12.2026 | Basel | Forschung | EVENTREIHE
+  Link: https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/asset-liability-talk
+
+- Menschen stärken, Organisationen entwickeln, Innovation voranbringen – Psychologie wirkt | Psychologie kompakt – online mit Prof. Dr. Dörte Resch
+  Score 72: Ringvorlesung zu angewandter Psychologie in Organisationen und Innovation passt thematisch zu New Work/Leadership und ermöglicht als öffentliches Format Informationsaustausch, auch wenn der Networking-Charakter bei einer 1h-Online-Session begrenzt ist.
+  15.12.2026 | Online | New Work | EVENTREIHE
+  Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/menschen-staerken-organisationen
+
+- Führung im KI-Zeitalter: Zusammenarbeit von Mensch und Maschine zukunftsfähig gestalten | Psychologie kompakt – online mit Prof. Dr. Raphael Boemelburg
+  Score 72: Diese Ringvorlesung zu KI-Führung und Mensch-Maschine-Zusammenarbeit trifft das weiche Kriterium New Work/Leadership gut, erfüllt als bekanntes Serienformat (Ringvorlesung) das Networking-Kriterium bedingt, bleibt aber als einstündiges Online-Vortragformat mit begrenztem Austauschpotenzial.
+  12.1.2027 | Online | New Work | EVENTREIHE
+  Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/fuehrung-im-ki-zeitalter
+
+- Bessere Betriebe, bessere Arbeit? Alternative Gestaltung von Tieflohnarbeit in der Schweiz | 1. + 2. Februar 2027
+  Score 82: Zweitägige Konferenz zu Arbeitswelt und New Work mit Forschungsergebnissen und Praxisbeispielen, die Networking zwischen Forschenden und Praxisakteuren ermöglicht und thematisch das weiche Kriterium 'New Work / Arbeitswelt' trifft.
+  1.2.2027 | Olten | Tagung/Konferenz
+  Link: https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/alternative-gestaltung-von-tieflohnarbeit-in-der-schweiz
+
+- Umgang mit Stress: Zwischen gesunder Bewältigung und Selbstgefährdung | Psychologie kompakt – online mit Prof. Dr. Andreas Krause
+  Score 72: Ringvorlesung (bekannter Treffer-Typ) mit öffentlichem Online-Format zu Stressbewältigung – thematisch relevant für New Work/Arbeitswelt, jedoch eher Vortrag mit begrenztem Networking-Potenzial.
+  16.2.2027 | Online | Bildung | EVENTREIHE
+  Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/umgang-mit-stress
+
+- Chancen und Risiken neuer Technologien – und die Rolle des Menschen | Psychologie kompakt – online mit Dr. Jonas Brüngger
+  Score 72: Ringvorlesung (bekannter Treffer) zu Technologie und Mensch/Psychologie mit Öffentlichkeitsbezug, jedoch Online-Format mit vermutlich begrenztem Networking-Potenzial.
+  16.3.2027 | Online | Bildung | EVENTREIHE
+  Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/chancen-risiken-neuer-technologien
+
+- Teams im Wandel: Zusammenarbeit psychologisch fundiert gestalten | Psychologie kompakt – online mit Prof. Dr. Dörte Resch
+  Score 72: Ringvorlesung (bekannter Treffer) zum Thema Teamzusammenarbeit und psychologische Gestaltung von Arbeitsprozessen passt thematisch zu New Work/Leadership, das Online-Format ermöglicht jedoch nur eingeschränkten Networking-Austausch zwischen verschiedenen Akteuren.
+  20.4.2027 | Online | New Work | EVENTREIHE
+  Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/teams-im-wandel
+
+- New Work braucht New Learning: Neue Formen des betrieblichen Lernens | Psychologie kompakt – online mit Dr. Miriam Nido und Dr. Christiane Herre
+  Score 72: Ringvorlesung zu New Work und betrieblichem Lernen erfüllt das Format-Kriterium (bekanntes Beispiel-Treffer-Format) und trifft das weiche Themenkriterium New Work/Lernen, jedoch ist das Networking-Potenzial bei einem einstündigen Online-Format begrenzt.
+  11.5.2027 | Online | New Work | EVENTREIHE
+  Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/new-work-braucht-new-learning
+
+- Hilft es, über Stress zu reden? Wie Gespräche bei der Arbeit zur Entlastung beitragen | Psychologie kompakt – online mit Cosima Dorsemagen
+  Score 72: Ringvorlesung zu arbeitsbezogenen Stressthemen mit Networking-Potenzial, passt zum weichen Kriterium 'Arbeitswelt' und ist ein bekanntes Trefferformat (Ringvorlesung).
+  15.6.2027 | Online | New Work | EVENTREIHE
+  Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/ueber-stress-reden
+
+- Eigenverantwortung: Wie wir sie fördern, ohne sie einzufordern | Psychologie kompakt – online mit Dr. Janna Küllenberg
+  Score 72: Ringvorlesung im Online-Format mit Diskussionspotenzial zu einem psychologisch-gesellschaftlich relevantem Thema (Eigenverantwortung), das Bezüge zu New Work/Leadership hat, jedoch primär ein Vortragsformat ohne expliziten Networking-Fokus zwischen verschiedenen Akteuren darstellt.
+  17.8.2027 | Online | Bildung | EVENTREIHE
+  Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/eigenverantwortung-einfordern
+
+- Bessere Personalauswahl mit KI – was steckt hinter dem Hype? | Psychologie kompakt – online mit Dr. Silvan Winkler
+  Score 62: Ringvorlesung zu KI in der Personalauswahl adressiert ein für Forschende relevantes Thema (New Work/HR/KI), ist jedoch ein einstündiges Online-Format mit vermutlich eingeschränktem Networking-Potenzial.
+  14.9.2027 | Online | New Work | EVENTREIHE
+  Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/bessere-personalauswahl-mit-ki
+
+- Wozu das Ganze? Zwischen Sinn und Sinnkrise bei der Arbeit | Psychologie kompakt – online mit Doris Hofer
+  Score 62: Ringvorlesung (bekannter Treffer) zum Thema Sinn bei der Arbeit passt thematisch zu New Work/Arbeitswelt, jedoch handelt es sich um ein reines Online-Vortrag-Format ohne expliziten Networking-Anteil.
+  12.10.2027 | Online | New Work | EVENTREIHE
+  Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/zwischen-sinn-und-sinnkrise-bei-der-arbeit
+
+- Warum wir nicht alles lernen wollen, was wir lernen könnten | Psychologie kompakt – online mit Dr. Katja Pässler
+  Score 72: Ringvorlesung (bekannter Treffer) zum Thema Lernpsychologie, das dem weichen Kriterium 'Lernen/New Work' entspricht, jedoch ist das Online-Format mit einstündiger Vortragsdauer ein Vortrag mit vermutlich begrenztem Networking-Potenzial.
+  2.11.2027 | Online | Bildung | EVENTREIHE
+  Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/warum-wir-nicht-alles-lernen-koennen
+
+- Wie unser Denken unser Handeln beeinflusst – Erkenntnisse für Ihren Berufsalltag | Psychologie kompakt – online mit Dr. Stefan Michel und Ursula Rudin
+  Score 62: Ringvorlesung (bekannter Treffer) zu angewandter Psychologie im Berufsalltag – erfüllt das Format-Kriterium als öffentliche Vortragsreihe mit Austauschpotenzial und berührt thematisch New Work/Arbeitswelt.
+  23.11.2027 | Online | New Work | EVENTREIHE
+  Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/wie-unser-denken-unser-handeln-beeinflusst
+
+- Erholung im Arbeitsalltag: Wie sie in jeder Karrierephase gelingt | Psychologie kompakt – online mit Dr. Brian Cardini
+  Score 62: Ringvorlesung im Online-Format zu Erholung im Arbeitsalltag thematisiert Arbeitswelt/Wohlbefinden, jedoch ist das Format eher Vortrag als interaktives Networking, was die Passgenauigkeit reduziert.
+  14.12.2027 | Online | New Work | EVENTREIHE
+  Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/erholung-im-arbeitsalltag
+
+=== ALLE 28 NEUEN EVENTS ===
+
+  1.   Musik im Advent am Campus Brugg-Windisch | 1.12.2026 | Brugg-Windisch
+      Link: https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/musik-im-advent-2026-windisch
+  2.   Musik im Advent Muttenz 2026 | 1.12.2026 | Muttenz
+      Link: https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/musik-im-advent-muttenz-2026
+  3.   Zwischen Engeln und Algorithmen: Vortrag von Carolyn Christov-Bakargiev | 2.12.2026 | Basel
+      Link: https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/zwischen-engeln-und-algorithmen-vortrag-von-carolyn-christov-bakargiev
+  4.   Winter Bazaar 2026: Kunst kaufen und Studierende unterstützen | 2.12.2026 | Basel
+      Link: https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/winter-bazaar-2026-kunst-kaufen-und-studierende-unterstuetzen
+  5.   Musik im Advent in Olten 2026 | 7.12.2026 | Olten
+      Link: https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/musik-im-advent-2026-olten
+  6.   Sing mit! Alle Jahre wieder | in der Arena des Centurion Towers | 7.12.2026 | Brugg-Windisch
+      Link: https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/sing-mit-alle-jahre-wieder
+  7. * Why non-banks mat­ter for fi­nan­cial sta­bil­i­ty: From the FSB’s on­go­ing mon­i­tor­ing to pri­vate cred­it and AI | 8. Dezember 2026 | 8.12.2026 | Basel
+      Link: https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/asset-liability-talk
+  8.   Singen im Advent | 14.12.2026 | 
+      Link: https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/singen-im-advent
+  9. * Menschen stärken, Organisationen entwickeln, Innovation voranbringen – Psychologie wirkt | Psychologie kompakt – online mit Prof. Dr. Dörte Resch | 15.12.2026 | Online
+      Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/menschen-staerken-organisationen
+ 10.   Schlusskritiken Bachelor und Master | 5.1.2027 | 
+      Link: https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/iarch-sk-hs26
+ 11. * Führung im KI-Zeitalter: Zusammenarbeit von Mensch und Maschine zukunftsfähig gestalten | Psychologie kompakt – online mit Prof. Dr. Raphael Boemelburg | 12.1.2027 | Online
+      Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/fuehrung-im-ki-zeitalter
+ 12.   Dämmerlicht | 31.1.2027 | Basel
+      Link: https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/daemmerlicht
+ 13. * Bessere Betriebe, bessere Arbeit? Alternative Gestaltung von Tieflohnarbeit in der Schweiz | 1. + 2. Februar 2027 | 1.2.2027 | Olten
+      Link: https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/alternative-gestaltung-von-tieflohnarbeit-in-der-schweiz
+ 14. * Umgang mit Stress: Zwischen gesunder Bewältigung und Selbstgefährdung | Psychologie kompakt – online mit Prof. Dr. Andreas Krause | 16.2.2027 | Online
+      Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/umgang-mit-stress
+ 15.   Puccini: Suor Angelica & Gianni Schicchi | 19.2.2027 | Basel
+      Link: https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/opernprojekt-puccini
+ 16.   WINGWOMEN Austausch: Frauen und Hormone | 4.3.2027 | 4.3.2027 | Brugg-Windisch
+      Link: https://www.fhnw.ch/de/technik-umwelt/aktuelles/veranstaltungen/alle/wingwomen-austausch-frauen-hormone
+ 17. * Chancen und Risiken neuer Technologien – und die Rolle des Menschen | Psychologie kompakt – online mit Dr. Jonas Brüngger | 16.3.2027 | Online
+      Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/chancen-risiken-neuer-technologien
+ 18.   WINGWOMEN Führungszirkel | 7.4.2027 | 7.4.2027 | Online
+      Link: https://www.fhnw.ch/de/technik-umwelt/aktuelles/veranstaltungen/alle/wingwomen-fuehrungszirkel
+ 19. * Teams im Wandel: Zusammenarbeit psychologisch fundiert gestalten | Psychologie kompakt – online mit Prof. Dr. Dörte Resch | 20.4.2027 | Online
+      Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/teams-im-wandel
+ 20. * New Work braucht New Learning: Neue Formen des betrieblichen Lernens | Psychologie kompakt – online mit Dr. Miriam Nido und Dr. Christiane Herre | 11.5.2027 | Online
+      Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/new-work-braucht-new-learning
+ 21. * Hilft es, über Stress zu reden? Wie Gespräche bei der Arbeit zur Entlastung beitragen | Psychologie kompakt – online mit Cosima Dorsemagen | 15.6.2027 | Online
+      Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/ueber-stress-reden
+ 22. * Eigenverantwortung: Wie wir sie fördern, ohne sie einzufordern | Psychologie kompakt – online mit Dr. Janna Küllenberg | 17.8.2027 | Online
+      Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/eigenverantwortung-einfordern
+ 23. * Bessere Personalauswahl mit KI – was steckt hinter dem Hype? | Psychologie kompakt – online mit Dr. Silvan Winkler | 14.9.2027 | Online
+      Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/bessere-personalauswahl-mit-ki
+ 24. * Wozu das Ganze? Zwischen Sinn und Sinnkrise bei der Arbeit | Psychologie kompakt – online mit Doris Hofer | 12.10.2027 | Online
+      Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/zwischen-sinn-und-sinnkrise-bei-der-arbeit
+ 25. * Warum wir nicht alles lernen wollen, was wir lernen könnten | Psychologie kompakt – online mit Dr. Katja Pässler | 2.11.2027 | Online
+      Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/warum-wir-nicht-alles-lernen-koennen
+ 26.   KommSchau27 – Save the Date | 10.11.2027 | Brugg-Windisch
+      Link: https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/kommschau27
+ 27. * Wie unser Denken unser Handeln beeinflusst – Erkenntnisse für Ihren Berufsalltag | Psychologie kompakt – online mit Dr. Stefan Michel und Ursula Rudin | 23.11.2027 | Online
+      Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/wie-unser-denken-unser-handeln-beeinflusst
+ 28. * Erholung im Arbeitsalltag: Wie sie in jeder Karrierephase gelingt | Psychologie kompakt – online mit Dr. Brian Cardini | 14.12.2027 | Online
+      Link: https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/erholung-im-arbeitsalltag

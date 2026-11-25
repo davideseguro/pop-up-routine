@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-18",
+  "scraped_at": "2026-11-25",
   "source_url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle",
-  "count": 86,
+  "count": 95,
   "events": [
     {
       "name": "Zu Hauptinhalt springen",
@@ -67,160 +67,6 @@
       "location": "Basel"
     },
     {
-      "name": "Erinnerungsraum: Szenografische Anregungen aus der Kindheit",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/erinnerungsraum-szenografische-anregungen-aus-der-kindheit",
-      "raw_text": "Ausstellung/Präsentation\nErinnerungsraum: Szenografische Anregungen aus der Kindheit\nStudierende aus dem ersten Semester des Bachelor-Studiengangs Innenarchitektur und Szenografie an der HGK Basel präsentieren vom 13. bis 19. November 2026 im CIVIC der HGK Basel ihre szenografischen Auseinandersetzungen mit Räumen ihrer Kindheit.\nDatum\n13.11.2026–19.11.2026\nDurchführungsort\nHGK Basel, CIVIC",
-      "date": "13.11.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Wheels: Golnaz Hosseini im Ausstellungsraum «der TANK» der HGK Basel",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/wheels-golnaz-hosseini-im-ausstellungsraum-der-tank-der-hgk-basel",
-      "raw_text": "Ausstellung/Präsentation\nWheels: Golnaz Hosseini im Ausstellungsraum «der TANK» der HGK Basel\nDas Institute Art Gender Nature (IAGN) präsentiert vom 13. bis 22. November 2026 im Ausstellungsraum «der TANK» der HGK Basel die Ausstellung «Wheels» mit Gemälden von Golnaz Hosseini, die von unkontrollierbaren Kräften handeln.\nDatum\n13.11.2026–22.11.2026\nDurchführungsort\nHGK Basel, «der TANK»",
-      "date": "13.11.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Fördermöglichkeiten in den Life Sciences",
-      "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/foerdermoeglichkeiten-in-den-life-sciences",
-      "raw_text": "Ausstellung/Präsentation\nFördermöglichkeiten in den Life Sciences\nLunch-Veranstaltung zu Fördermöglichkeiten in der Schweiz und Europäischen Union\nDatum\n18.11.2026, 12:00–14:00 Uhr\nDurchführungsort\nWalter Klybeck",
-      "date": "18.11.2026",
-      "location": ""
-    },
-    {
-      "name": "Forschungsseminar: Vortrag von Dr. Markus Kohlstädt",
-      "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/nachhaltige-herstellung-von-perowskit-modulen-strategien-fuer-skalierbare-bauelemente-mit-geringer-materialabhaengigkeit",
-      "raw_text": "Workshop/Seminar\nForschungsseminar: Vortrag von Dr. Markus Kohlstädt\nNachhaltige Herstellung von Perowskit-Modulen: Strategien für skalierbare Bauelemente mit geringer Materialabhängigkeit - Dr. Markus Kohlstädt, Universität Freiburg und Fraunhofer ISE\nDatum\n18.11.2026, 12:30–13:15 Uhr\nDurchführungsort\nHörsaal 02.S.21, Campus Muttenz",
-      "date": "18.11.2026",
-      "location": "Muttenz"
-    },
-    {
-      "name": "Schulleitungsforum Solothurn\n«Wenn es knistert und kracht»",
-      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/schulleitungsforum",
-      "raw_text": "Tagung/Kongress\nSchulleitungsforum Solothurn\n«Wenn es knistert und kracht»\nDas Schulleitungsforum schafft Raum für Dialog, Austausch und Vernetzung.\nDatum\n18.11.2026, 13:45–16:45 Uhr\nDurchführungsort\nOlten",
-      "date": "18.11.2026",
-      "location": "Olten"
-    },
-    {
-      "name": "On Connection: Prozessgestaltung und Zusammenarbeit",
-      "url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/new-work-konkret/on-connection",
-      "raw_text": "Ringvorlesung\nOn Connection: Prozessgestaltung und Zusammenarbeit\nPerspektiven auf Gestaltung als relationale Praxis\nDatum\n18.11.2026, 17:15–18:15 Uhr\nDurchführungsort\nBasel",
-      "date": "18.11.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "PFAS Summit 2026",
-      "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/pfas-summit-2026",
-      "raw_text": "Tagung/Kongress\nPFAS Summit 2026\nWissenschaft, Analyse und Lösungen vereinen\nDatum\n19.11.2026, 09:00–18:00 Uhr\nDurchführungsort\nCampus Muttenz",
-      "date": "19.11.2026",
-      "location": "Muttenz"
-    },
-    {
-      "name": "Bibliothek FHNW. Im Fokus.\nKI HOT TOPIC @ FHNW: AI-Assisted Search",
-      "url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle/bibliothek-fhnw-im-fokus",
-      "raw_text": "Anderes\nBibliothek FHNW. Im Fokus.\nKI HOT TOPIC @ FHNW: AI-Assisted Search\nSie möchten Ihre Recherche effektiv gestalten, schnell und einfach Literatur zitieren oder KI-Tools für Ihr Studium oder den Arbeitsalltag nutzen?\nDatum\n19.11.2026, 12:15–12:45 Uhr\nDurchführungsort\nOnline",
-      "date": "19.11.2026",
-      "location": "Online"
-    },
-    {
-      "name": "Beethoven-Akademie VIII: Beethovens Lieder\nEinblicke in Vokaltechnik und Chorpraxis bei Beethoven, mit Thomas Seedorf",
-      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/beethoven-akademie-viii",
-      "raw_text": "Workshop/Seminar\nBeethoven-Akademie VIII: Beethovens Lieder\nEinblicke in Vokaltechnik und Chorpraxis bei Beethoven, mit Thomas Seedorf\n19. November 2026, Workshop zu Vokalpraxis im frühen 19. Jahrhundert und zu Beethovens Liedern. Mit Christian Hilz (Schola Cantorum Basiliensis) und Thomas Seedorf.\nDatum\n19.11.2026, 13:30–14:30 Uhr\nDurchführungsort\nLetzi, Raum 95-301",
-      "date": "19.11.2026",
-      "location": ""
-    },
-    {
-      "name": "Schlussbouquet mit Stimmen und Stimmungen\nCampusChöre Muttenz und Olten",
-      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/schlussbouquet-der-austausch",
-      "raw_text": "Konzert\nSchlussbouquet mit Stimmen und Stimmungen\nCampusChöre Muttenz und Olten\nRund 100 Sängerinnen und Sänger der CampusChöre Muttenz und Olten beschliessen «Der Austausch».\nDatum\n19.11.2026, 16:45–17:00 Uhr\nDurchführungsort\nMuttenz",
-      "date": "19.11.2026",
-      "location": "Olten"
-    },
-    {
-      "name": "Jubiläumsfest: 40 Jahre Jazz-Ausbildung in Basel\nEröffnung & Konzerte",
-      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/jubilaeumsfest",
-      "raw_text": "Anderes\nJubiläumsfest: 40 Jahre Jazz-Ausbildung in Basel\nEröffnung & Konzerte\nVom 19. bis 22. November 2026 feiern wir am Jazzcampus 40 Jahre Jazz-Ausbildung in Basel und damit einen einzigartigen Weg von der ersten privaten Initiative über abenteuerliches Unternehmertum, Vereinswesen und vernetzende Festivals bis zur Integration in die Musikschule der Musik-Akademie Basel und zur Gründung des Instituts Jazz in der Hochschule für Musik Basel FHNW. Vier Tage lang gibt es über 20 Konzerte, verschiedene Formate zum Mitmachen, eine Afterparty und ein kulinarisches Angebot. Schüler:innen, Studierende, Dozierende, Alumni und langjährige Wegbegleiter:innen gestalten das Jubiläumsfest gemeinsam und bringen die Vielfalt von vier Jahrzehnten auf die Bühne.\nDatum\n19.11.2026, 18:00–22:00 Uhr\nDurchführungsort\nJazzcampus Basel",
-      "date": "19.11.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Kunst Kann – Eine interaktive Tagung\nKunst Kann – Eine interaktive Tagung",
-      "url": "https://www.fhnw.ch/de/soziale-arbeit/aktuelles/veranstaltungen/alle/kunst-kann",
-      "raw_text": "Tagung/Kongress\nKunst Kann – Eine interaktive Tagung\nKunst Kann – Eine interaktive Tagung\nWas kann Kunst? Kann man anschauen, kann man kaufen oder kann man machen?\nDatum\n20.11.2026–21.11.2026\nDurchführungsort\nMuseum Tinguely, Basel",
-      "date": "20.11.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Kunst Kann – Eine interaktive Tagung zum künstlerischen Potenzial von Inklusion und Partizipation",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/kunst-kann-eine-interaktive-tagung-zum-kuenstlerischen-potenzial-von-inklusion-und-partizipation",
-      "raw_text": "Tagung/Kongress\nKunst Kann – Eine interaktive Tagung zum künstlerischen Potenzial von Inklusion und Partizipation\nDie HGK Basel FHNW, die Pädagogische Hochschule FHNW und die Hochschule für Soziale Arbeit FHNW veranstalten am 20./21. November 2026 mit dem Museum Tinguely die Tagung «Kunst Kann» zum künstlerischen Potenzial von Inklusion und Partizipation.\nDatum\n20.11.2026–21.11.2026\nDurchführungsort\nMuseum Tinguely",
-      "date": "20.11.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Projektforum Basel\n20. November 2026",
-      "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/projektforum-basel",
-      "raw_text": "Anderes\nProjektforum Basel\n20. November 2026\nGewinnen Sie einen Eindruck, wie Studierende auch für Ihre Organisation Lösungen entwickeln könnten.\nDatum\n20.11.2026, 13:30–17:00 Uhr\nDurchführungsort\nBasel",
-      "date": "20.11.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Chorvesper «archiving the universe III»\nCampusChor Windisch",
-      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/chorvesper-archiving-the-universe-iii",
-      "raw_text": "Konzert\nChorvesper «archiving the universe III»\nCampusChor Windisch\nDer CampusChor Windisch singt in der Freitagsvesper der Predigerkirche Zürich – vom Spiritual zu Coldplay.\nDatum\n20.11.2026, 18:30–20:00 Uhr\nDurchführungsort\nZürich",
-      "date": "20.11.2026",
-      "location": "Windisch"
-    },
-    {
-      "name": "Praxis- und Netzwerktagung 2026 – Sport in der Schule",
-      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/praxis-und-netzwerktagung-2026-sport-in-der-schule",
-      "raw_text": "Tagung/Kongress\nPraxis- und Netzwerktagung 2026 – Sport in der Schule\nBewegung macht Schule – und wir bringen sie gemeinsam voran!\nDatum\n21.11.2026, 08:00–17:00 Uhr\nDurchführungsort\nWindisch",
-      "date": "21.11.2026",
-      "location": "Windisch"
-    },
-    {
-      "name": "Circular Solutions for Life Sciences",
-      "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/circular-solutions-for-life-sciences",
-      "raw_text": "Tagung/Kongress\nCircular Solutions for Life Sciences\nVernetzung von Innovatoren im Bereich Kreislaufwirtschaft mit Vertretern aus dem Life-Sciences-Sektor\nDatum\n23.11.2026, 16:00–19:00 Uhr\nDurchführungsort\nNovartis Pavilion",
-      "date": "23.11.2026",
-      "location": ""
-    },
-    {
-      "name": "Students in Concert\nStudents in Concert",
-      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/students-in-concert-2026",
-      "raw_text": "Konzert\nStudents in Concert\nStudents in Concert\nStudierende zeigen, was sie drauf haben!\nDatum\n23.11.2026, 18:30–20:00 Uhr\nDurchführungsort\nBrugg-Windisch",
-      "date": "23.11.2026",
-      "location": "Brugg-Windisch"
-    },
-    {
-      "name": "Seminar: Recycling von Kunststoffen verstehen\n24.11.2026",
-      "url": "https://www.fhnw.ch/de/technik-umwelt/aktuelles/veranstaltungen/alle/recycling-kunststoffe-molekulare-charakterisierung-materialqualitaet",
-      "raw_text": "Anderes\nSeminar: Recycling von Kunststoffen verstehen\n24.11.2026\nDieses Seminar bietet einen kompakten Überblick über moderne analytische Strategien – von der molekularen Struktur bis zu makroskopischen Materialeigenschaften.\nDatum\n24.11.2026, 09:00–17:00 Uhr\nDurchführungsort\nFHNW Campus Brugg-Windisch, Gebäude 1, Audimax 1.045",
-      "date": "24.11.2026",
-      "location": "Brugg-Windisch"
-    },
-    {
-      "name": "Psychologie kompakt – online\nPsychology meets Personal Finance: Wie man junge Erwachsene für die 3. Säule begeistert",
-      "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online",
-      "raw_text": "Ringvorlesung\nPsychologie kompakt – online\nPsychology meets Personal Finance: Wie man junge Erwachsene für die 3. Säule begeistert\nAktuelle Erkenntnisse aus Forschung und Entwicklung der angewandten Psychologie zu Themen aus Wirtschaft und Arbeit – kompakt vermittelt, mit neuen Impulsen für Ihre berufliche Praxis.\nDatum\n24.11.2026, 12:00–13:00 Uhr\nDurchführungsort\nOnline",
-      "date": "24.11.2026",
-      "location": "Online"
-    },
-    {
-      "name": "Forschungsdatenmanagement in Zusammenarbeit mit der Praxis\nPanel-Diskussion, 24. November 2026",
-      "url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle/forschungsdatenmanagement-in-zusammenarbeit-mit-der-praxis",
-      "raw_text": "Anderes\nForschungsdatenmanagement in Zusammenarbeit mit der Praxis\nPanel-Diskussion, 24. November 2026\nPanel-Diskussion mit Expert*innen aus Forschung, Industrie und Recht, 24. November 2026, FHNW Campus Muttenz.\nDatum\n24.11.2026, 15:15–17:00 Uhr\nDurchführungsort\nMuttenz",
-      "date": "24.11.2026",
-      "location": "Muttenz"
-    },
-    {
-      "name": "colloquium48\nGender Balance Series 1",
-      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/forschung-am-dienstag",
-      "raw_text": "Ringvorlesung\ncolloquium48\nGender Balance Series 1\ncolloquium48 bietet Forschenden und Forschungsinteressierten eine Plattform zum Austausch.\nDatum\n24.11.2026, 19:00–20:30 Uhr\nDurchführungsort\nZi 6-301, Campus Musik-Akademie Basel",
-      "date": "24.11.2026",
-      "location": "Basel"
-    },
-    {
       "name": "Forschungsseminar: Vortrag von Dr. Britta Steffens",
       "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/wie-mathematische-modelle-die-klinische-entscheidungsfindung-beeinflussen-koennen-ein-weg-von-der-forschung-zur-praxis",
       "raw_text": "Workshop/Seminar\nForschungsseminar: Vortrag von Dr. Britta Steffens\nWie mathematische Modelle die klinische Entscheidungsfindung beeinflussen können: Ein Weg von der Forschung zur Praxis - Dr. Britta Steffens, Pädiatrische Pharmakologie und Pharmakometrie, Universitäts-Kinderspital Basel (UKBB) & CTL, FHNW\nDatum\n25.11.2026, 12:30–13:15 Uhr\nDurchführungsort\nHörsaal 02.S.21, Campus Muttenz",
@@ -256,9 +102,16 @@
       "location": "Basel"
     },
     {
-      "name": "Education meets Innovation | Eine neue Meet-up-Reihe\nRoberta – Lernen mit Robotern",
+      "name": "Bibliothek FHNW. Im Fokus.\nQuellenbewertung: Mit CRAAP- und 5W-Methode Informationen kritisch prüfen",
+      "url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle/bibliothek-fhnw-im-fokus",
+      "raw_text": "Anderes\nBibliothek FHNW. Im Fokus.\nQuellenbewertung: Mit CRAAP- und 5W-Methode Informationen kritisch prüfen\nSie möchten Ihre Recherche effektiv gestalten, schnell und einfach Literatur zitieren oder KI-Tools für Ihr Studium oder den Arbeitsalltag nutzen?\nDatum\n26.11.2026, 12:15–12:45 Uhr\nDurchführungsort\nOnline",
+      "date": "26.11.2026",
+      "location": "Online"
+    },
+    {
+      "name": "VERSCHOBEN: Education meets Innovation\nRoberta – Lernen mit Robotern",
       "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/education-meets-innovation",
-      "raw_text": "Workshop/Seminar\nEducation meets Innovation | Eine neue Meet-up-Reihe\nRoberta – Lernen mit Robotern\nBildung entsteht dort, wo neue Ideen auf unterschiedliche Perspektiven treffen.\nDatum\n26.11.2026, 16:00–17:30 Uhr\nDurchführungsort\nMuttenz",
+      "raw_text": "Workshop/Seminar\nVERSCHOBEN: Education meets Innovation\nRoberta – Lernen mit Robotern\nBildung entsteht dort, wo neue Ideen auf unterschiedliche Perspektiven treffen.\nDatum\n26.11.2026, 16:00–17:30 Uhr\nDurchführungsort\nMuttenz",
       "date": "26.11.2026",
       "location": "Muttenz"
     },
@@ -284,6 +137,20 @@
       "location": "Basel"
     },
     {
+      "name": "Musik im Advent am Campus Brugg-Windisch",
+      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/musik-im-advent-2026-windisch",
+      "raw_text": "Konzert\nMusik im Advent am Campus Brugg-Windisch\nAnkommen, Innehalten & Verweilen über Mittag\nDatum\n1.12.2026–18.12.2026\nDurchführungsort\nBrugg-Windisch",
+      "date": "1.12.2026",
+      "location": "Brugg-Windisch"
+    },
+    {
+      "name": "Musik im Advent Muttenz 2026",
+      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/musik-im-advent-muttenz-2026",
+      "raw_text": "Konzert\nMusik im Advent Muttenz 2026\nAnkommen, Innehalten & Verweilen über Mittag\nDatum\n1.12.2026–18.12.2026\nDurchführungsort\nMuttenz",
+      "date": "1.12.2026",
+      "location": "Muttenz"
+    },
+    {
       "name": "Neurodiversität – verstehen, reflektieren, gestalten",
       "url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle/neurodiversitaet-verstehen-reflektieren-gestalten",
       "raw_text": "Neurodiversität – verstehen, reflektieren, gestalten\nWie inklusiv sind unsere Hochschulen für neurodivergente Menschen?\nDatum\n1.12.2026, 12:00–14:00 Uhr\nDurchführungsort\nFHNW Campus Olten, FHNW Campus Muttenz oder online",
@@ -305,6 +172,20 @@
       "location": "Muttenz"
     },
     {
+      "name": "colloquium48\nForum Musikpädagogik - Natalia Ardila-Mantilla",
+      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/forschung-am-dienstag",
+      "raw_text": "Ringvorlesung\ncolloquium48\nForum Musikpädagogik - Natalia Ardila-Mantilla\ncolloquium48 bietet Forschenden und Forschungsinteressierten eine Plattform zum Austausch.\nDatum\n1.12.2026, 17:00–18:30 Uhr\nDurchführungsort\nZi 6-301, Campus Musik-Akademie Basel",
+      "date": "1.12.2026",
+      "location": "Basel"
+    },
+    {
+      "name": "Zwischen Engeln und Algorithmen: Vortrag von Carolyn Christov-Bakargiev",
+      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/zwischen-engeln-und-algorithmen-vortrag-von-carolyn-christov-bakargiev",
+      "raw_text": "Anderes\nZwischen Engeln und Algorithmen: Vortrag von Carolyn Christov-Bakargiev\nDie Kuratorin Carolyn Christov-Bakargiev, Honorary Guest Professor an der HGK Basel, referiert am 2. Dezember 2026 in einem öffentlichen Vortrag an der HGK Basel über Kunst, Algorithmen und die Herausbildung von Subjektivität im 21. Jahrhundert.\nDatum\n2.12.2026, 11:00–12:00 Uhr\nDurchführungsort\nHGK Basel, Aula",
+      "date": "2.12.2026",
+      "location": "Basel"
+    },
+    {
       "name": "Der Rote Knopf\nEine szenische Lesung des Theaterlabors Olten",
       "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/der-rote-knopf",
       "raw_text": "Anderes\nDer Rote Knopf\nEine szenische Lesung des Theaterlabors Olten\nEine szenische Lesung des Theaterlabors Olten\nDatum\n2.12.2026, 12:15–12:45 Uhr\nDurchführungsort\nOlten",
@@ -317,6 +198,13 @@
       "raw_text": "Workshop/Seminar\nForschungsseminar: Vortrag von Prof. Dr. Francesca Paradisi\nDie Biokatalyse Schritt für Schritt vorantreiben, ein Enzym nach dem anderen - Prof. Dr. Francesca Paradisi, DCBP, Universität Bern\nDatum\n2.12.2026, 12:30–13:15 Uhr\nDurchführungsort\nHörsaal 02.S.21, Campus Muttenz",
       "date": "2.12.2026",
       "location": "Muttenz"
+    },
+    {
+      "name": "Winter Bazaar 2026: Kunst kaufen und Studierende unterstützen",
+      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/winter-bazaar-2026-kunst-kaufen-und-studierende-unterstuetzen",
+      "raw_text": "Anderes\nWinter Bazaar 2026: Kunst kaufen und Studierende unterstützen\nDie Foundation for Art and Design in Basel (FAB) lanciert vom 2. bis 8. Dezember 2026 den neuen Winter Bazaar an der HGK Basel: Über 90 Kunst- und Designschaffende verkaufen Werke zugunsten von Studierenden in finanziell herausfordernden Situationen.\nDatum\n2.12.2026–8.12.2026\nDurchführungsort\nHGK Basel, Ausstellungsraum «der Tank»",
+      "date": "2.12.2026",
+      "location": "Basel"
     },
     {
       "name": "Animal-Computer Interaction Conference\n2. - 5. Dezember 2026",
@@ -368,6 +256,27 @@
       "location": "Olten"
     },
     {
+      "name": "Musik im Advent in Olten 2026",
+      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/musik-im-advent-2026-olten",
+      "raw_text": "Konzert\nMusik im Advent in Olten 2026\nAnkommen, Innehalten & Verweilen über Mittag\nDatum\n7.12.2026–17.12.2026\nDurchführungsort\nOlten",
+      "date": "7.12.2026",
+      "location": "Olten"
+    },
+    {
+      "name": "Sing mit! Alle Jahre wieder\nin der Arena des Centurion Towers",
+      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/sing-mit-alle-jahre-wieder",
+      "raw_text": "Konzert\nSing mit! Alle Jahre wieder\nin der Arena des Centurion Towers\nSchnapp dir ein Notenblatt, wärme dich mit einem Getränk und geniesse die Musik – mit Kindern aus der Region Brugg und dem Bez-Chor Brugg.\nDatum\n7.12.2026, 17:30–18:30 Uhr\nDurchführungsort\nBrugg-Windisch",
+      "date": "7.12.2026",
+      "location": "Brugg-Windisch"
+    },
+    {
+      "name": "Why non-banks mat­ter for fi­nan­cial sta­bil­i­ty: From the FSB’s on­go­ing mon­i­tor­ing to pri­vate cred­it and AI\n8. Dezember 2026",
+      "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/asset-liability-talk",
+      "raw_text": "Ringvorlesung\nWhy non-banks mat­ter for fi­nan­cial sta­bil­i­ty: From the FSB’s on­go­ing mon­i­tor­ing to pri­vate cred­it and AI\n8. Dezember 2026\nVortrag zum Thema «Asset- und Liability-Management».\nDatum\n8.12.2026, 17:15–18:45 Uhr\nDurchführungsort\nBasel",
+      "date": "8.12.2026",
+      "location": "Basel"
+    },
+    {
       "name": "Still sitzen\nStill sitzen",
       "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/still-sitzen",
       "raw_text": "Anderes\nStill sitzen\nStill sitzen\nDas Theaterlabor gewährt einen Einblick in seine künstlerische Recherche zur Königsdisziplin der Bewegung – dem Stillsitzen.\nDatum\n8.12.2026, 18:15–18:45 Uhr\nDurchführungsort\nBrugg-Windisch",
@@ -393,6 +302,20 @@
       "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/ki-im-griff-oder-im-griff-der-ki-die-rolle-von-ki-in-der-aus-und-weiterbildung-von-mint-lehrpersonen",
       "raw_text": "Anderes\nPodiuMINT / KI im Griff oder im Griff der KI?\nOnline-Podium\nMit Prof. Dr. Lucio Negrini und Prof. Dr. Dennis Komm\nDatum\n11.12.2026, 11:00–12:00 Uhr\nDurchführungsort\nOnline",
       "date": "11.12.2026",
+      "location": "Online"
+    },
+    {
+      "name": "Singen im Advent",
+      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/singen-im-advent",
+      "raw_text": "Konzert\nSingen im Advent\nZum zweiten Mal singen 500 Kinder in der Trafohalle – und wir freuen uns besonders, dass Studierende der ersten Ausgabe nun als Lehrpersonen mit ihren eigenen Klassen dabei sind.\nDatum\n14.12.2026–15.12.2026\nDurchführungsort\nBaden",
+      "date": "14.12.2026",
+      "location": ""
+    },
+    {
+      "name": "Menschen stärken, Organisationen entwickeln, Innovation voranbringen – Psychologie wirkt\nPsychologie kompakt – online mit Prof. Dr. Dörte Resch",
+      "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/menschen-staerken-organisationen",
+      "raw_text": "Ringvorlesung\nMenschen stärken, Organisationen entwickeln, Innovation voranbringen – Psychologie wirkt\nPsychologie kompakt – online mit Prof. Dr. Dörte Resch\nPsychologie kompakt – online mit Prof. Dr. Dörte Resch\nDatum\n15.12.2026, 12:00–13:00 Uhr\nDurchführungsort\nOnline",
+      "date": "15.12.2026",
       "location": "Online"
     },
     {
@@ -431,6 +354,20 @@
       "location": ""
     },
     {
+      "name": "Schlusskritiken Bachelor und Master",
+      "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/iarch-sk-hs26",
+      "raw_text": "Ausstellung/Präsentation\nSchlusskritiken Bachelor und Master\nDatum\n5.1.2027–7.1.2027",
+      "date": "5.1.2027",
+      "location": ""
+    },
+    {
+      "name": "Führung im KI-Zeitalter: Zusammenarbeit von Mensch und Maschine zukunftsfähig gestalten\nPsychologie kompakt – online mit Prof. Dr. Raphael Boemelburg",
+      "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/fuehrung-im-ki-zeitalter",
+      "raw_text": "Ringvorlesung\nFührung im KI-Zeitalter: Zusammenarbeit von Mensch und Maschine zukunftsfähig gestalten\nPsychologie kompakt – online mit Prof. Dr. Raphael Boemelburg\nPsychologie kompakt – online mit Prof. Dr. Raphael Boemelburg\nDatum\n12.1.2027, 12:00–13:00 Uhr\nDurchführungsort\nOnline",
+      "date": "12.1.2027",
+      "location": "Online"
+    },
+    {
       "name": "Lecture Series IDCE: Jasmine Guffond (Berlin)",
       "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/lecture-series-idce-jasmine-guffond-berlin",
       "raw_text": "Ringvorlesung\nLecture Series IDCE: Jasmine Guffond (Berlin)\nIm Rahmen der aktuellen Lecture Series des Institute Digital Communication Environments (IDCE) der HGK Basel bietet am 13. Januar 2027 der Vortrag von Jasmine Guffond Gelegenheit, das Schaffen der Klangkünstlerin und Komponistin näher kennenzulernen.\nDatum\n13.1.2027, 17:15–18:45 Uhr\nDurchführungsort\nHGK Basel, Aula",
@@ -454,7 +391,7 @@
     {
       "name": "MasterForum Winter 2027",
       "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/masterforum-winter-2027",
-      "raw_text": "Ausstellung/Präsentation\nMasterForum Winter 2027\nEinladung zu den Präsentationen der Masterthesen vom Herbstsemester 2026/27\nDatum\n19.1.2027",
+      "raw_text": "Ausstellung/Präsentation\nMasterForum Winter 2027\nMaster Thesis Presentation Autumn Semester 2026\nDatum\n19.1.2027",
       "date": "19.1.2027",
       "location": ""
     },
@@ -466,11 +403,39 @@
       "location": "Muttenz"
     },
     {
+      "name": "Dämmerlicht",
+      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/daemmerlicht",
+      "raw_text": "Konzert\nDämmerlicht\nSarah Maria Sun, das Grosse Orchester des Instituts Klassik und Heinz Holliger bringen die Musik von Beethoven, Debussy und Holliger ins Stadtcasino!\nDatum\n31.1.2027, 11:00–13:00 Uhr\nDurchführungsort\nStadtcasino Basel",
+      "date": "31.1.2027",
+      "location": "Basel"
+    },
+    {
+      "name": "Bessere Betriebe, bessere Arbeit? Alternative Gestaltung von Tieflohnarbeit in der Schweiz\n1. + 2. Februar 2027",
+      "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/alternative-gestaltung-von-tieflohnarbeit-in-der-schweiz",
+      "raw_text": "Tagung/Kongress\nBessere Betriebe, bessere Arbeit? Alternative Gestaltung von Tieflohnarbeit in der Schweiz\n1. + 2. Februar 2027\nDie Konferenz präsentiert aktuelle Forschungsergebnisse und Praxisbeispiele zu alternativer Gestaltung von Tieflohnarbeit und diskutiert Perspektiven für die Zukunft der Arbeit in der Schweiz.\nDatum\n1.2.2027–2.2.2027\nDurchführungsort\nOlten",
+      "date": "1.2.2027",
+      "location": "Olten"
+    },
+    {
       "name": "Antrittsvorlesung von Prof. Dr. Bram Stieltjes",
       "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/antrittsvorlesung-von-prof-dr-bram-stieltjes",
       "raw_text": "Workshop/Seminar\nAntrittsvorlesung von Prof. Dr. Bram Stieltjes\nOpen-Source-Datenmodelle als Grundlage der digitalen Souveränität und KI in der Medizin\nDatum\n4.2.2027, 16:00–18:00 Uhr\nDurchführungsort\nHörsaal 01.W.09, Campus Muttenz",
       "date": "4.2.2027",
       "location": "Muttenz"
+    },
+    {
+      "name": "Umgang mit Stress: Zwischen gesunder Bewältigung und Selbstgefährdung\nPsychologie kompakt – online mit Prof. Dr. Andreas Krause",
+      "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/umgang-mit-stress",
+      "raw_text": "Ringvorlesung\nUmgang mit Stress: Zwischen gesunder Bewältigung und Selbstgefährdung\nPsychologie kompakt – online mit Prof. Dr. Andreas Krause\nPsychologie kompakt – online mit Prof. Dr. Andreas Krause\nDatum\n16.2.2027, 12:00–13:00 Uhr\nDurchführungsort\nOnline",
+      "date": "16.2.2027",
+      "location": "Online"
+    },
+    {
+      "name": "Puccini: Suor Angelica & Gianni Schicchi",
+      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/opernprojekt-puccini",
+      "raw_text": "Konzert\nPuccini: Suor Angelica & Gianni Schicchi\nTragödie trifft Komödie: Zwei kontrastreiche Einakter aus Puccinis \"Il trittico\", präsentiert von Sänger:innen und dem Orchester des Instituts Klassik. Musikalische Leitung: Florian Ziemen\nDatum\n19.2.2027, 19:30–20:30 Uhr\nDurchführungsort\nVoltahalle Basel",
+      "date": "19.2.2027",
+      "location": "Basel"
     },
     {
       "name": "Netzwerkveranstaltung BSLB: KI in der Beratung - Werkzeug, Störfaktor oder Gamechanger?\n23. Februar 2027",
@@ -494,6 +459,13 @@
       "location": "Olten"
     },
     {
+      "name": "WINGWOMEN Austausch: Frauen und Hormone\n4.3.2027",
+      "url": "https://www.fhnw.ch/de/technik-umwelt/aktuelles/veranstaltungen/alle/wingwomen-austausch-frauen-hormone",
+      "raw_text": "Anderes\nWINGWOMEN Austausch: Frauen und Hormone\n4.3.2027\nFür alle Frauen im WIng-Studium, im Beruf oder mit Interesse am Studium. Treffen, austauschen, vernetzen.\nDatum\n4.3.2027, 18:30–21:00 Uhr\nDurchführungsort\nRaum 5.0B16, Brugg-Windisch",
+      "date": "4.3.2027",
+      "location": "Brugg-Windisch"
+    },
+    {
       "name": "Microplastics.ch - Fachtagung zu Mikroplastik\nTeilnahme als Besucherin/Besucher",
       "url": "https://www.fhnw.ch/de/technik-umwelt/aktuelles/veranstaltungen/alle/microplastics-fachtagung",
       "raw_text": "Tagung/Kongress\nMicroplastics.ch - Fachtagung zu Mikroplastik\nTeilnahme als Besucherin/Besucher\nWissenschaftliche Fachtagung zu Mikroplastik: Forschungsergebnisse teilen, Herausforderungen diskutieren und Zusammenarbeit fördern.\nDatum\n12.3.2027, 09:00–19:00 Uhr\nDurchführungsort\n5210 Windisch",
@@ -515,11 +487,25 @@
       "location": ""
     },
     {
+      "name": "Chancen und Risiken neuer Technologien – und die Rolle des Menschen\nPsychologie kompakt – online mit Dr. Jonas Brüngger",
+      "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/chancen-risiken-neuer-technologien",
+      "raw_text": "Ringvorlesung\nChancen und Risiken neuer Technologien – und die Rolle des Menschen\nPsychologie kompakt – online mit Dr. Jonas Brüngger\nPsychologie kompakt – online mit Dr. Jonas Brüngger\nDatum\n16.3.2027, 12:00–13:00 Uhr\nDurchführungsort\nOnline",
+      "date": "16.3.2027",
+      "location": "Online"
+    },
+    {
       "name": "Netzwerktreffen Diversitätsorientierte Sprachförderung und DaZ",
       "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/netzwerktreffen-diversitaetsorientierte-sprachfoerderung-und-daz",
       "raw_text": "Tagung/Kongress\nNetzwerktreffen Diversitätsorientierte Sprachförderung und DaZ\nAm Netzwerktreffen treffen sich (DaZ-)Lehrpersonen.\nDatum\n3.4.2027, 08:45–13:15 Uhr\nDurchführungsort\nBrugg-Windisch",
       "date": "3.4.2027",
       "location": "Brugg-Windisch"
+    },
+    {
+      "name": "WINGWOMEN Führungszirkel\n7.4.2027",
+      "url": "https://www.fhnw.ch/de/technik-umwelt/aktuelles/veranstaltungen/alle/wingwomen-fuehrungszirkel",
+      "raw_text": "Anderes\nWINGWOMEN Führungszirkel\n7.4.2027\nFür alle Frauen im WIng-Studium, im Beruf oder mit Interesse am Studium. Treffen, austauschen, vernetzen. Sei dabei!\nDatum\n7.4.2027, 18:30–21:00 Uhr\nDurchführungsort\nOnline",
+      "date": "7.4.2027",
+      "location": "Online"
     },
     {
       "name": "IM² Research Day 2027",
@@ -536,6 +522,13 @@
       "location": "Muttenz"
     },
     {
+      "name": "Teams im Wandel: Zusammenarbeit psychologisch fundiert gestalten\nPsychologie kompakt – online mit Prof. Dr. Dörte Resch",
+      "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/teams-im-wandel",
+      "raw_text": "Ringvorlesung\nTeams im Wandel: Zusammenarbeit psychologisch fundiert gestalten\nPsychologie kompakt – online mit Prof. Dr. Dörte Resch\nPsychologie kompakt – online mit Prof. Dr. Dörte Resch\nDatum\n20.4.2027, 12:00–13:00 Uhr\nDurchführungsort\nOnline",
+      "date": "20.4.2027",
+      "location": "Online"
+    },
+    {
       "name": "Plattform Betriebliches Gesundheitsmanagement",
       "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/plattform-betriebliches-gesundheitsmanagement",
       "raw_text": "Tagung/Kongress\nPlattform Betriebliches Gesundheitsmanagement\nDie Plattform BGM bringt Fachpersonen aus dem BGM-Bereich zusammen für einen vertrauensvollen Austausch auf Augenhöhe.\nDatum\n28.4.2027, 13:00–17:00 Uhr\nDurchführungsort\nOlten",
@@ -548,6 +541,20 @@
       "raw_text": "Tagung/Kongress\nNetzwerktreffen PICTS-net – Save the Date\nAktuell bleiben. Sich austauschen. Gemeinsam gestalten.\nDatum\n5.5.2027, 14:00–17:00 Uhr\nDurchführungsort\nBrugg-Windisch",
       "date": "5.5.2027",
       "location": "Brugg-Windisch"
+    },
+    {
+      "name": "Schulleitungsforum Solothurn\n«Wenn KI den Schulalltag verändert»",
+      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/schulleitungsforum",
+      "raw_text": "Tagung/Kongress\nSchulleitungsforum Solothurn\n«Wenn KI den Schulalltag verändert»\nDas Schulleitungsforum schafft Raum für Dialog, Austausch und Vernetzung.\nDatum\n10.5.2027, 13:45–16:45 Uhr\nDurchführungsort\nOlten",
+      "date": "10.5.2027",
+      "location": "Olten"
+    },
+    {
+      "name": "New Work braucht New Learning: Neue Formen des betrieblichen Lernens\nPsychologie kompakt – online mit Dr. Miriam Nido und Dr. Christiane Herre",
+      "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/new-work-braucht-new-learning",
+      "raw_text": "Ringvorlesung\nNew Work braucht New Learning: Neue Formen des betrieblichen Lernens\nPsychologie kompakt – online mit Dr. Miriam Nido und Dr. Christiane Herre\nPsychologie kompakt – online mit Dr. Miriam Nido und Dr. Christiane Herre\nDatum\n11.5.2027, 17:00–18:00 Uhr\nDurchführungsort\nOnline",
+      "date": "11.5.2027",
+      "location": "Online"
     },
     {
       "name": "Fünfter internationaler FHNW Rover Träff\nFHNW Rover Träff",
@@ -592,6 +599,13 @@
       "location": "Basel"
     },
     {
+      "name": "Hilft es, über Stress zu reden? Wie Gespräche bei der Arbeit zur Entlastung beitragen\nPsychologie kompakt – online mit Cosima Dorsemagen",
+      "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/ueber-stress-reden",
+      "raw_text": "Ringvorlesung\nHilft es, über Stress zu reden? Wie Gespräche bei der Arbeit zur Entlastung beitragen\nPsychologie kompakt – online mit Cosima Dorsemagen\nPsychologie kompakt – online mit Cosima Dorsemagen\nDatum\n15.6.2027, 17:00–18:00 Uhr\nDurchführungsort\nOnline",
+      "date": "15.6.2027",
+      "location": "Online"
+    },
+    {
       "name": "Geomatik Summer School",
       "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/geomatik-summer-school",
       "raw_text": "Anderes\nGeomatik Summer School\nIn der Geomatik Summer School kannst du während drei Tagen erleben, was Geomatik ist und verschiedene Bereiche der Geomatik vertieft kennenlernen und ausprobieren.\nDatum\n11.8.2027–13.8.2027\nDurchführungsort\nMuttenz",
@@ -599,11 +613,60 @@
       "location": "Muttenz"
     },
     {
+      "name": "Eigenverantwortung: Wie wir sie fördern, ohne sie einzufordern\nPsychologie kompakt – online mit Dr. Janna Küllenberg",
+      "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/eigenverantwortung-einfordern",
+      "raw_text": "Ringvorlesung\nEigenverantwortung: Wie wir sie fördern, ohne sie einzufordern\nPsychologie kompakt – online mit Dr. Janna Küllenberg\nPsychologie kompakt – online mit Dr. Janna Küllenberg\nDatum\n17.8.2027, 12:00–13:00 Uhr\nDurchführungsort\nOnline",
+      "date": "17.8.2027",
+      "location": "Online"
+    },
+    {
+      "name": "Bessere Personalauswahl mit KI – was steckt hinter dem Hype?\nPsychologie kompakt – online mit Dr. Silvan Winkler",
+      "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/bessere-personalauswahl-mit-ki",
+      "raw_text": "Ringvorlesung\nBessere Personalauswahl mit KI – was steckt hinter dem Hype?\nPsychologie kompakt – online mit Dr. Silvan Winkler\nPsychologie kompakt – online mit Dr. Silvan Winkler\nDatum\n14.9.2027, 16:00–17:00 Uhr\nDurchführungsort\nOnline",
+      "date": "14.9.2027",
+      "location": "Online"
+    },
+    {
+      "name": "Wozu das Ganze? Zwischen Sinn und Sinnkrise bei der Arbeit\nPsychologie kompakt – online mit Doris Hofer",
+      "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/zwischen-sinn-und-sinnkrise-bei-der-arbeit",
+      "raw_text": "Ringvorlesung\nWozu das Ganze? Zwischen Sinn und Sinnkrise bei der Arbeit\nPsychologie kompakt – online mit Doris Hofer\nPsychologie kompakt – online mit Doris Hofer\nDatum\n12.10.2027, 12:00–13:00 Uhr\nDurchführungsort\nOnline",
+      "date": "12.10.2027",
+      "location": "Online"
+    },
+    {
       "name": "Kontakttag 2027 - Life Sciences Career Event",
       "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/kontakttag-2027",
       "raw_text": "Ausstellung/Präsentation\nKontakttag 2027 - Life Sciences Career Event\nUnternehmen und Studierende im direkten Austausch!\nDatum\n27.10.2027, 17:00–19:00 Uhr\nDurchführungsort\nAula, FHNW Campus Muttenz",
       "date": "27.10.2027",
       "location": "Muttenz"
+    },
+    {
+      "name": "Warum wir nicht alles lernen wollen, was wir lernen könnten\nPsychologie kompakt – online mit Dr. Katja Pässler",
+      "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/warum-wir-nicht-alles-lernen-koennen",
+      "raw_text": "Ringvorlesung\nWarum wir nicht alles lernen wollen, was wir lernen könnten\nPsychologie kompakt – online mit Dr. Katja Pässler\nPsychologie kompakt – online mit Dr. Katja Pässler\nDatum\n2.11.2027, 12:00–13:00 Uhr\nDurchführungsort\nOnline",
+      "date": "2.11.2027",
+      "location": "Online"
+    },
+    {
+      "name": "KommSchau27 – Save the Date",
+      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/kommschau27",
+      "raw_text": "Tagung/Kongress\nKommSchau27 – Save the Date\nDie KommSchau ist ein Weiterbildungsangebot der Beratungsstelle Digitale Medien in Schule und Unterricht – imedias des Instituts Weiterbildung und Beratung in Kooperation mit dem Departement Bildung, Kultur und Sport des Kantons Aargau und dem Volksschulamt des Kantons Solothurn.\nDatum\n10.11.2027, 13:15–18:00 Uhr\nDurchführungsort\nBrugg-Windisch",
+      "date": "10.11.2027",
+      "location": "Brugg-Windisch"
+    },
+    {
+      "name": "Wie unser Denken unser Handeln beeinflusst – Erkenntnisse für Ihren Berufsalltag\nPsychologie kompakt – online mit Dr. Stefan Michel und Ursula Rudin",
+      "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/wie-unser-denken-unser-handeln-beeinflusst",
+      "raw_text": "Ringvorlesung\nWie unser Denken unser Handeln beeinflusst – Erkenntnisse für Ihren Berufsalltag\nPsychologie kompakt – online mit Dr. Stefan Michel und Ursula Rudin\nPsychologie kompakt – online mit Dr. Stefan Michel und Ursula Rudin\nDatum\n23.11.2027, 12:00–13:00 Uhr\nDurchführungsort\nOnline",
+      "date": "23.11.2027",
+      "location": "Online"
+    },
+    {
+      "name": "Erholung im Arbeitsalltag: Wie sie in jeder Karrierephase gelingt\nPsychologie kompakt – online mit Dr. Brian Cardini",
+      "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/erholung-im-arbeitsalltag",
+      "raw_text": "Ringvorlesung\nErholung im Arbeitsalltag: Wie sie in jeder Karrierephase gelingt\nPsychologie kompakt – online mit Dr. Brian Cardini\nPsychologie kompakt – online mit Dr. Brian Cardini\nDatum\n14.12.2027, 17:00–18:00 Uhr\nDurchführungsort\nOnline",
+      "date": "14.12.2027",
+      "location": "Online"
     }
   ]
 }
