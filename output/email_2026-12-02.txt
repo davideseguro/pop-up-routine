@@ -1,0 +1,42 @@
+==============================================================
+  POP-UP Routine - Neue FHNW-Veranstaltungen
+==============================================================
+
+[SICHERHEITSHINWEIS]
+Diese E-Mail wurde automatisiert von einer KI erstellt und ueber einen externen Gmail-Account (claudeforschungssupport@gmail.com) versendet. Aus Sicherheitsgruenden werden alle Links als vollstaendige URLs dargestellt und nicht hinter Linktexten verborgen. Bitte pruefe jede URL vor dem Klick. Oeffne niemals einen Link aus dieser Mail, der hinter einem Linktext versteckt ist - das waere ein Anzeichen fuer Manipulation.
+
+Scrape vom 2026-12-02
+11 neue Events, davon 1 Vorschlaege
+Quelle: https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle
+
+=== CLAUDE'S VORSCHLAEGE (1) ===
+
+- Open VDC Factory | Open VDC Factory 2027
+  Score 72: Tagung im Bereich Virtual Design & Construction (VDC) mit Vernetzungsformat und Fokus auf Informationsintegration und Prozesstransformation, was Austausch zwischen verschiedenen Akteuren aus Bau, Technologie und Forschung ermöglicht.
+  9.6.2027 | Muttenz | Tagung/Konferenz | EVENTREIHE
+  Link: https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/open-vdc-factory-2027
+
+=== ALLE 11 NEUEN EVENTS ===
+
+  1.   Abschlusskolloquium CAS IPD / Allianz | Abschlusskolloquium CAS IPD / Allianz | 4.12.2026 | Online
+      Link: https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/akq-cas-ipd-allianz
+  2.   Studientage Studio31 | Workshop Maqam | 4.12.2026 | 
+      Link: https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/studientage-studio31
+  3.   Terrain 092: Charlotte Matter über Nicht-Produktivität in der Kunst | 7.12.2026 | Basel
+      Link: https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/terrain-092-charlotte-matter-ueber-nicht-produktivitaet-in-der-kunst
+  4.   Werkgespräche mit Studierenden der HGK Basel zur Ausstellung «Far Reach» in der Kunsthalle Basel | 8.12.2026 | Basel
+      Link: https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/werkgespraeche-mit-studierenden-der-hgk-basel-zur-ausstellung-far-reach-in-der-kunsthalle-basel
+  5.   Art in Conflict: Wenn Information zur Waffe wird | 9.12.2026 | Basel
+      Link: https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/art-in-conflict-wenn-information-zur-waffe-wird
+  6.   Flumen: Videoprojektion von Dirk Koy auf dem Messeplatz in Basel | 12.12.2026 | Basel
+      Link: https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/flumen-videoprojektion-von-dirk-koy-auf-dem-messeplatz-in-basel
+  7.   Meadow: Naomé Nazire Tahmaz und Max Zbinden im Kunstraum DOCK in Basel | 18.12.2026 | Basel
+      Link: https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/meadow-naome-nazire-tahmaz-und-max-zbinden-im-kunstraum-dock-in-basel
+  8.   Release und Plattentaufe von «Seil Sounds» | Release und Plattentaufe | 18.12.2026 | Basel
+      Link: https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/plattentaufe-seil-sounds
+  9.   Open House 2027 der HGK Basel – mit Info-Anlass für Studieninteressierte | 15.1.2027 | Basel
+      Link: https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/open-house-2027-der-hgk-basel-mit-info-anlass-fuer-studieninteressierte
+ 10.   Art in Conflict: Geteilte Worte – kollektives Schreiben | 20.1.2027 | Basel
+      Link: https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/art-in-conflict-geteilte-worte-kollektives-schreiben
+ 11. * Open VDC Factory | Open VDC Factory 2027 | 9.6.2027 | Muttenz
+      Link: https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/open-vdc-factory-2027

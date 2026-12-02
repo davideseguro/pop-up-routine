@@ -1,0 +1,85 @@
+{
+  "diffed_at": "2026-12-02",
+  "baseline_count": 95,
+  "current_count": 95,
+  "new_count": 11,
+  "events": [
+    {
+      "name": "Abschlusskolloquium CAS IPD / Allianz\nAbschlusskolloquium CAS IPD / Allianz",
+      "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/akq-cas-ipd-allianz",
+      "raw_text": "Anderes\nAbschlusskolloquium CAS IPD / Allianz\nAbschlusskolloquium CAS IPD / Allianz\nDer CAS IPD / Allianz seinem Ende entgegen und die Teilnehmenden präsentieren die Resultate ihrer Zertifikatsarbeiten.\nDatum\n4.12.2026, 08:30–16:15 Uhr\nDurchführungsort\nOnline oder vor Ort",
+      "date": "4.12.2026",
+      "location": "Online"
+    },
+    {
+      "name": "Studientage Studio31\nWorkshop Maqam",
+      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/studientage-studio31",
+      "raw_text": "Workshop/Seminar\nStudientage Studio31\nWorkshop Maqam\nWorkshops, Präsentationen und Konzerte aus der aktuellen Arbeit von Studio31, Interkulturelles Zentrum für Mikrotonalität und Vieltönigkeit\nDatum\n4.12.2026, 14:00–17:00 Uhr\nDurchführungsort\nStudio Eckenstein",
+      "date": "4.12.2026",
+      "location": ""
+    },
+    {
+      "name": "Terrain 092: Charlotte Matter über Nicht-Produktivität in der Kunst",
+      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/terrain-092-charlotte-matter-ueber-nicht-produktivitaet-in-der-kunst",
+      "raw_text": "Anderes\nTerrain 092: Charlotte Matter über Nicht-Produktivität in der Kunst\nIm Rahmen der 92. Ausgabe von Terrain, dem Veranstaltungsformat des Institute Arts and Design Education (IADE) der HGK Basel, referiert die Kunsthistorikerin Prof. Dr. Charlotte Matter am 7. Dezember 2026 über Nicht-Produktivität in der Kunst.\nDatum\n7.12.2026, 18:15–19:45 Uhr\nDurchführungsort\nHGK Basel, Aula",
+      "date": "7.12.2026",
+      "location": "Basel"
+    },
+    {
+      "name": "Werkgespräche mit Studierenden der HGK Basel zur Ausstellung «Far Reach» in der Kunsthalle Basel",
+      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/werkgespraeche-mit-studierenden-der-hgk-basel-zur-ausstellung-far-reach-in-der-kunsthalle-basel",
+      "raw_text": "Anderes\nWerkgespräche mit Studierenden der HGK Basel zur Ausstellung «Far Reach» in der Kunsthalle Basel\nStudierende des Bachelor-Studiengangs Vermittlung in Kunst und Design des Institute Arts and Design Education (IADE) gestalten am 8. und 10. Dezember 2026 zwei Werkgespräche zur aktuellen Gruppenausstellung «Far Reach» in der Kunsthalle Basel.\nDatum\n8.12.2026, 18:30–19:30 Uhr\nDurchführungsort\nKunsthalle Basel",
+      "date": "8.12.2026",
+      "location": "Basel"
+    },
+    {
+      "name": "Art in Conflict: Wenn Information zur Waffe wird",
+      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/art-in-conflict-wenn-information-zur-waffe-wird",
+      "raw_text": "Anderes\nArt in Conflict: Wenn Information zur Waffe wird\nIn der von der Mediathek der HGK Basel mitveranstalteten Gesprächsreihe «Art in Conflict» diskutieren am 9. Dezember 2026 die !Mediengruppe Bitnik und Karena Avedissian über Desinformation und digitale Propaganda.\nDatum\n9.12.2026, 17:30–19:00 Uhr\nDurchführungsort\nTheaterhaus Gessnerallee, Zürich",
+      "date": "9.12.2026",
+      "location": "Basel"
+    },
+    {
+      "name": "Flumen: Videoprojektion von Dirk Koy auf dem Messeplatz in Basel",
+      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/flumen-videoprojektion-von-dirk-koy-auf-dem-messeplatz-in-basel",
+      "raw_text": "Ausstellung/Präsentation\nFlumen: Videoprojektion von Dirk Koy auf dem Messeplatz in Basel\nDer Künstler Dirk Koy, Dozent am Institute Digital Communication Environments (IDCE) der HGK Basel, präsentiert vom 12. Dezember 2026 bis 22. Januar 2027 mit «Flumen» eine grossformatige Videoprojektion auf dem Messeplatz in Basel.\nDatum\n12.12.2026–22.1.2027\nDurchführungsort\nMesse Basel, Halle 2",
+      "date": "12.12.2026",
+      "location": "Basel"
+    },
+    {
+      "name": "Meadow: Naomé Nazire Tahmaz und Max Zbinden im Kunstraum DOCK in Basel",
+      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/meadow-naome-nazire-tahmaz-und-max-zbinden-im-kunstraum-dock-in-basel",
+      "raw_text": "Ausstellung/Präsentation\nMeadow: Naomé Nazire Tahmaz und Max Zbinden im Kunstraum DOCK in Basel\nNaomé Nazire Tahmaz und Max Zbinden, Studierende im Bachelor-Studiengang Bildende Kunst des Institute Art Gender Nature (IAGN) der HGK Basel, präsentieren vom 18. Dezember 2026 bis 22. Januar 2027 die Ausstellung «Meadow» im Kunstraum DOCK in Basel.\nDatum\n18.12.2026–22.1.2027\nDurchführungsort\nDOCK, Basel",
+      "date": "18.12.2026",
+      "location": "Basel"
+    },
+    {
+      "name": "Release und Plattentaufe von «Seil Sounds»\nRelease und Plattentaufe",
+      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/plattentaufe-seil-sounds",
+      "raw_text": "Ausstellung/Präsentation\nRelease und Plattentaufe von «Seil Sounds»\nRelease und Plattentaufe\n18. Dezember 2026 Release und Plattentaufe von «Seil Sounds» mit Martina Lussi, Flo Kaufmann und Michel Roth.\nDatum\n18.12.2026, 18:00–20:00 Uhr\nDurchführungsort\nPlattfon Records Basel",
+      "date": "18.12.2026",
+      "location": "Basel"
+    },
+    {
+      "name": "Open House 2027 der HGK Basel – mit Info-Anlass für Studieninteressierte",
+      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/open-house-2027-der-hgk-basel-mit-info-anlass-fuer-studieninteressierte",
+      "raw_text": "Anderes\nOpen House 2027 der HGK Basel – mit Info-Anlass für Studieninteressierte\nDie Hochschule für Gestaltung und Kunst Basel FHNW lädt am 15. Januar 2027 alle Kunst-, Design- und Kulturinteressierten zum Open House auf den Campus der HGK Basel ein. In diesem Rahmen findet auch ein Info-Anlass für Studieninteressierte statt.\nDatum\n15.1.2027, 12:00–21:00 Uhr\nDurchführungsort\nHGK Basel",
+      "date": "15.1.2027",
+      "location": "Basel"
+    },
+    {
+      "name": "Art in Conflict: Geteilte Worte – kollektives Schreiben",
+      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/art-in-conflict-geteilte-worte-kollektives-schreiben",
+      "raw_text": "Anderes\nArt in Conflict: Geteilte Worte – kollektives Schreiben\nIn der von der Mediathek der HGK Basel mitveranstalteten Gesprächsreihe «Art in Conflict» diskutieren am 20. Januar 2027 die Autorin Ulrike Ulrich sowie die transdisziplinäre Künstlerin Sandra Hetzl über kollektives Schreiben und Übersetzen.\nDatum\n20.1.2027, 17:30–19:00 Uhr\nDurchführungsort\nTheaterhaus Gessnerallee",
+      "date": "20.1.2027",
+      "location": "Basel"
+    },
+    {
+      "name": "Open VDC Factory\nOpen VDC Factory 2027",
+      "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/open-vdc-factory-2027",
+      "raw_text": "Tagung/Kongress\nOpen VDC Factory\nOpen VDC Factory 2027\nUnter dem Leitbild \"Connect & Create - Information integriert, Prozesse transformiert\" beschäftigen wir uns mit der Frage, welche zentralen Elemente zusammen geführt werden müssen, um unser gestalterisches Potenzial am besten freizuschalten.\nDatum\n9.6.2027, 15:45–20:00 Uhr\nDurchführungsort\nFHNW Campus Muttenz",
+      "date": "9.6.2027",
+      "location": "Muttenz"
+    }
+  ]
+}
