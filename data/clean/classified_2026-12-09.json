@@ -1,0 +1,23 @@
+{
+  "scraped_at": null,
+  "classified_at": "2026-12-09",
+  "source_url": null,
+  "model": "claude-sonnet-4-6",
+  "threshold": 55,
+  "count": 1,
+  "recommendations_count": 0,
+  "events": [
+    {
+      "name": "Vortrag «Ein Haus ...»",
+      "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/vortrag-ein-haus-11-11-2026",
+      "raw_text": "Vortrag «Ein Haus ...»\n‹Villa Ruba, Arnhem, The Netherlands, 2024› | Dyvik Kahlen, Porto und Palma de Mallorca\nDatum\n11.11.2026–11.12.2026, 19:00–Open End\nDurchführungsort\nBasel",
+      "date": "11.11.2026",
+      "location": "Basel",
+      "match_score": 10,
+      "category": "Kunst/Kultur",
+      "reason": "Es handelt sich um einen Architekturvortrag ohne erkennbares Networking- oder Diskussionsformat zwischen verschiedenen Akteuren, der eher einer Präsentation/Ausstellung ähnelt.",
+      "is_series": false,
+      "is_recommendation": false
+    }
+  ]
+}

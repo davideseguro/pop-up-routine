@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-02",
+  "scraped_at": "2026-12-09",
   "source_url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle",
-  "count": 95,
+  "count": 80,
   "events": [
     {
       "name": "Zu Hauptinhalt springen",
@@ -67,6 +67,13 @@
       "location": "Basel"
     },
     {
+      "name": "Vortrag «Ein Haus ...»",
+      "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/vortrag-ein-haus-11-11-2026",
+      "raw_text": "Vortrag «Ein Haus ...»\n‹Villa Ruba, Arnhem, The Netherlands, 2024› | Dyvik Kahlen, Porto und Palma de Mallorca\nDatum\n11.11.2026–11.12.2026, 19:00–Open End\nDurchführungsort\nBasel",
+      "date": "11.11.2026",
+      "location": "Basel"
+    },
+    {
       "name": "Musik im Advent Muttenz 2026",
       "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/musik-im-advent-muttenz-2026",
       "raw_text": "Konzert\nMusik im Advent Muttenz 2026\nAnkommen, Innehalten & Verweilen über Mittag\nDatum\n30.11.2026–18.12.2026\nDurchführungsort\nMuttenz",
@@ -81,144 +88,11 @@
       "location": "Muttenz"
     },
     {
-      "name": "Zwischen Engeln und Algorithmen: Vortrag von Carolyn Christov-Bakargiev",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/zwischen-engeln-und-algorithmen-vortrag-von-carolyn-christov-bakargiev",
-      "raw_text": "Anderes\nZwischen Engeln und Algorithmen: Vortrag von Carolyn Christov-Bakargiev\nDie Kuratorin Carolyn Christov-Bakargiev, Honorary Guest Professor an der HGK Basel, referiert am 2. Dezember 2026 in einem öffentlichen Vortrag an der HGK Basel über Kunst, Algorithmen und die Herausbildung von Subjektivität im 21. Jahrhundert.\nDatum\n2.12.2026, 11:00–12:00 Uhr\nDurchführungsort\nHGK Basel, Aula",
-      "date": "2.12.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Der Rote Knopf\nEine szenische Lesung des Theaterlabors Olten",
-      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/der-rote-knopf",
-      "raw_text": "Anderes\nDer Rote Knopf\nEine szenische Lesung des Theaterlabors Olten\nEine szenische Lesung des Theaterlabors Olten\nDatum\n2.12.2026, 12:15–12:45 Uhr\nDurchführungsort\nOlten",
-      "date": "2.12.2026",
-      "location": "Olten"
-    },
-    {
-      "name": "Forschungsseminar: Vortrag von Prof. Dr. Francesca Paradisi",
-      "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/biokatalyse-schritt-fuer-schritt-vorantreiben-ein-enzym-nach-dem-anderen",
-      "raw_text": "Workshop/Seminar\nForschungsseminar: Vortrag von Prof. Dr. Francesca Paradisi\nDie Biokatalyse Schritt für Schritt vorantreiben, ein Enzym nach dem anderen - Prof. Dr. Francesca Paradisi, DCBP, Universität Bern\nDatum\n2.12.2026, 12:30–13:15 Uhr\nDurchführungsort\nHörsaal 02.S.21, Campus Muttenz",
-      "date": "2.12.2026",
-      "location": "Muttenz"
-    },
-    {
-      "name": "Winter Bazaar 2026: Kunst kaufen und Studierende unterstützen",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/winter-bazaar-2026-kunst-kaufen-und-studierende-unterstuetzen",
-      "raw_text": "Anderes\nWinter Bazaar 2026: Kunst kaufen und Studierende unterstützen\nDie Foundation for Art and Design in Basel (FAB) lanciert vom 2. bis 8. Dezember 2026 den neuen Winter Bazaar an der HGK Basel: Über 90 Kunst- und Designschaffende verkaufen Werke zugunsten von Studierenden in finanziell herausfordernden Situationen.\nDatum\n2.12.2026–8.12.2026\nDurchführungsort\nHGK Basel, Ausstellungsraum «der Tank»",
-      "date": "2.12.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Animal-Computer Interaction Conference\n2. - 5. Dezember 2026",
-      "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/animal-computer-interaction-conference",
-      "raw_text": "Tagung/Kongress\nAnimal-Computer Interaction Conference\n2. - 5. Dezember 2026\nDie weltweit führende Veranstaltung im wachsenden Forschungsfeld Animal-Computer Interaction (ACI)\nDatum\n2.12.2026–5.12.2026\nDurchführungsort\nBrugg-Windisch",
-      "date": "2.12.2026",
-      "location": "Brugg-Windisch"
-    },
-    {
-      "name": "Lecture Series IDCE: Barbara Probst (New York / München)",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/lecture-series-idce-barbara-probst-new-york-muenchen",
-      "raw_text": "Ringvorlesung\nLecture Series IDCE: Barbara Probst (New York / München)\nIm Rahmen der aktuellen Lecture Series des Institute Digital Communication Environments (IDCE) der HGK Basel bietet am 2. Dezember 2026 der Vortrag von Barbara Probst Gelegenheit, das Werk der Fotografin und bildenden Künstlerin näher kennenzulernen.\nDatum\n2.12.2026, 17:15–18:45 Uhr\nDurchführungsort\nHGK Basel, Aula",
-      "date": "2.12.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Vortrag «Ein Haus ...»",
-      "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/vortrag-ein-haus-02-12-2026",
-      "raw_text": "Vortrag «Ein Haus ...»\n‹Mehrgenerationenhaus Görzer Strasse, München, 2024› | ETAL, München\nDatum\n2.12.2026, 19:00–Open End\nDurchführungsort\nBasel",
-      "date": "2.12.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Bibliothek FHNW. Im Fokus.\nSwisscovery Refresh: wissenschaftliche Literatur à gogo",
-      "url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle/bibliothek-fhnw-im-fokus",
-      "raw_text": "Anderes\nBibliothek FHNW. Im Fokus.\nSwisscovery Refresh: wissenschaftliche Literatur à gogo\nSie möchten Ihre Recherche effektiv gestalten, schnell und einfach Literatur zitieren oder KI-Tools für Ihr Studium oder den Arbeitsalltag nutzen?\nDatum\n3.12.2026, 12:15–12:45 Uhr\nDurchführungsort\nOnline",
-      "date": "3.12.2026",
-      "location": "Online"
-    },
-    {
-      "name": "Beethoven-Akademie X: Beethovens 9. Symphonie\nDiskussionsrunde I",
-      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/beethoven-akademie-x",
-      "raw_text": "Workshop/Seminar\nBeethoven-Akademie X: Beethovens 9. Symphonie\nDiskussionsrunde I\n3. Dezember 2026, Kurzvorträge und Diskussionen rund um die Erstaufführung der 9. Symphonie. Mit Beate Angelika Kraus, Birgit Lodes und Thomas Seedorf.\nDatum\n3.12.2026, 13:30–16:30 Uhr\nDurchführungsort\nStudio Eckenstein",
-      "date": "3.12.2026",
-      "location": ""
-    },
-    {
-      "name": "Sinn bei der Arbeit",
-      "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/sinn-bei-der-arbeit",
-      "raw_text": "Workshop/Seminar\nSinn bei der Arbeit\nEin gemeinsamer Afterwork-Anlass mit der SWIPPA rund um Sinn und Sinnförderung.\nDatum\n3.12.2026, 18:00–20:00 Uhr\nDurchführungsort\nFHNW Campus Olten",
-      "date": "3.12.2026",
-      "location": "Olten"
-    },
-    {
-      "name": "«Hack Apertus» Basel\n4. - 5. Dezember 2026",
-      "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/hack-apertus-basel",
-      "raw_text": "Anderes\n«Hack Apertus» Basel\n4. - 5. Dezember 2026\nDu möchtest die Möglichkeiten von Künstlicher Intelligenz nicht nur erleben, sondern aktiv mitgestalten?\nDatum\n4.12.2026–5.12.2026, 08:00–22:00 Uhr\nDurchführungsort\nBasel",
-      "date": "4.12.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Abschlusskolloquium CAS IPD / Allianz\nAbschlusskolloquium CAS IPD / Allianz",
-      "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/akq-cas-ipd-allianz",
-      "raw_text": "Anderes\nAbschlusskolloquium CAS IPD / Allianz\nAbschlusskolloquium CAS IPD / Allianz\nDer CAS IPD / Allianz seinem Ende entgegen und die Teilnehmenden präsentieren die Resultate ihrer Zertifikatsarbeiten.\nDatum\n4.12.2026, 08:30–16:15 Uhr\nDurchführungsort\nOnline oder vor Ort",
-      "date": "4.12.2026",
-      "location": "Online"
-    },
-    {
-      "name": "SO TECHFORUM 2026\n4. Dezember 2026",
-      "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/so-techforum",
-      "raw_text": "Tagung/Kongress\nSO TECHFORUM 2026\n4. Dezember 2026\nDer Technologieanlass im Kanton Solothurn\nDatum\n4.12.2026, 10:00–16:00 Uhr\nDurchführungsort\nOlten",
-      "date": "4.12.2026",
-      "location": "Olten"
-    },
-    {
-      "name": "Studientage Studio31\nWorkshop Maqam",
-      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/studientage-studio31",
-      "raw_text": "Workshop/Seminar\nStudientage Studio31\nWorkshop Maqam\nWorkshops, Präsentationen und Konzerte aus der aktuellen Arbeit von Studio31, Interkulturelles Zentrum für Mikrotonalität und Vieltönigkeit\nDatum\n4.12.2026, 14:00–17:00 Uhr\nDurchführungsort\nStudio Eckenstein",
-      "date": "4.12.2026",
-      "location": ""
-    },
-    {
       "name": "Musik im Advent in Olten 2026",
       "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/musik-im-advent-2026-olten",
       "raw_text": "Konzert\nMusik im Advent in Olten 2026\nAnkommen, Innehalten & Verweilen über Mittag\nDatum\n7.12.2026–17.12.2026\nDurchführungsort\nOlten",
       "date": "7.12.2026",
       "location": "Olten"
-    },
-    {
-      "name": "Sing mit! Alle Jahre wieder\nin der Arena des Centurion Towers",
-      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/sing-mit-alle-jahre-wieder",
-      "raw_text": "Konzert\nSing mit! Alle Jahre wieder\nin der Arena des Centurion Towers\nSchnapp dir ein Notenblatt, wärme dich mit einem Getränk und geniesse die Musik – mit Kindern aus der Region Brugg und dem Bez-Chor Brugg.\nDatum\n7.12.2026, 17:30–18:30 Uhr\nDurchführungsort\nBrugg-Windisch",
-      "date": "7.12.2026",
-      "location": "Brugg-Windisch"
-    },
-    {
-      "name": "Terrain 092: Charlotte Matter über Nicht-Produktivität in der Kunst",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/terrain-092-charlotte-matter-ueber-nicht-produktivitaet-in-der-kunst",
-      "raw_text": "Anderes\nTerrain 092: Charlotte Matter über Nicht-Produktivität in der Kunst\nIm Rahmen der 92. Ausgabe von Terrain, dem Veranstaltungsformat des Institute Arts and Design Education (IADE) der HGK Basel, referiert die Kunsthistorikerin Prof. Dr. Charlotte Matter am 7. Dezember 2026 über Nicht-Produktivität in der Kunst.\nDatum\n7.12.2026, 18:15–19:45 Uhr\nDurchführungsort\nHGK Basel, Aula",
-      "date": "7.12.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Why non-banks mat­ter for fi­nan­cial sta­bil­i­ty: From the FSB’s on­go­ing mon­i­tor­ing to pri­vate cred­it and AI\n8. Dezember 2026",
-      "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/asset-liability-talk",
-      "raw_text": "Ringvorlesung\nWhy non-banks mat­ter for fi­nan­cial sta­bil­i­ty: From the FSB’s on­go­ing mon­i­tor­ing to pri­vate cred­it and AI\n8. Dezember 2026\nVortrag zum Thema «Asset- und Liability-Management».\nDatum\n8.12.2026, 17:15–18:45 Uhr\nDurchführungsort\nHybrid: Basel und online",
-      "date": "8.12.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Still sitzen\nStill sitzen",
-      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/still-sitzen",
-      "raw_text": "Anderes\nStill sitzen\nStill sitzen\nDas Theaterlabor gewährt einen Einblick in seine künstlerische Recherche zur Königsdisziplin der Bewegung – dem Stillsitzen.\nDatum\n8.12.2026, 18:15–18:45 Uhr\nDurchführungsort\nBrugg-Windisch",
-      "date": "8.12.2026",
-      "location": "Brugg-Windisch"
-    },
-    {
-      "name": "Werkgespräche mit Studierenden der HGK Basel zur Ausstellung «Far Reach» in der Kunsthalle Basel",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/werkgespraeche-mit-studierenden-der-hgk-basel-zur-ausstellung-far-reach-in-der-kunsthalle-basel",
-      "raw_text": "Anderes\nWerkgespräche mit Studierenden der HGK Basel zur Ausstellung «Far Reach» in der Kunsthalle Basel\nStudierende des Bachelor-Studiengangs Vermittlung in Kunst und Design des Institute Arts and Design Education (IADE) gestalten am 8. und 10. Dezember 2026 zwei Werkgespräche zur aktuellen Gruppenausstellung «Far Reach» in der Kunsthalle Basel.\nDatum\n8.12.2026, 18:30–19:30 Uhr\nDurchführungsort\nKunsthalle Basel",
-      "date": "8.12.2026",
-      "location": "Basel"
     },
     {
       "name": "Forschungsseminar: Vortrag von Dr. rer. medic. Iris Schulz",
@@ -237,9 +111,23 @@
     {
       "name": "Beethoven-Akademie XI: Kammermusik\nWorkshops mit Ossian's Dream",
       "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/beethoven-akademie-xi",
-      "raw_text": "Workshop/Seminar\nBeethoven-Akademie XI: Kammermusik\nWorkshops mit Ossian's Dream\n10. Dezember 2026, Workshop zu quellenbasierten Arbeitsweisen für Kammermusikensembles. Mit dem Ensemble Ossian's Dream.\nDatum\n10.12.2026, 10:00–17:00 Uhr\nDurchführungsort\nStudio Eckenstein",
+      "raw_text": "Workshop/Seminar\nBeethoven-Akademie XI: Kammermusik\nWorkshops mit Ossian's Dream\n10. Dezember 2026, Workshop zu quellenbasierten Arbeitsweisen für Kammermusikensembles. Mit dem Ensemble Ossian's Dream.\nDatum\n10.12.2026, 10:00–15:30 Uhr\nDurchführungsort\nStudio Eckenstein / Akademie-Zimmer",
       "date": "10.12.2026",
       "location": ""
+    },
+    {
+      "name": "Bibliothek FHNW. Im Fokus.\nZotero: Mehr als nur Literaturverwaltung – für weniger Zeitaufwand",
+      "url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle/bibliothek-fhnw-im-fokus",
+      "raw_text": "Anderes\nBibliothek FHNW. Im Fokus.\nZotero: Mehr als nur Literaturverwaltung – für weniger Zeitaufwand\nSie möchten Ihre Recherche effektiv gestalten, schnell und einfach Literatur zitieren oder KI-Tools für Ihr Studium oder den Arbeitsalltag nutzen?\nDatum\n10.12.2026, 12:15–12:45 Uhr\nDurchführungsort\nOnline",
+      "date": "10.12.2026",
+      "location": "Online"
+    },
+    {
+      "name": "Werkgespräche mit Studierenden der HGK Basel zur Ausstellung «Far Reach» in der Kunsthalle Basel",
+      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/werkgespraeche-mit-studierenden-der-hgk-basel-zur-ausstellung-far-reach-in-der-kunsthalle-basel",
+      "raw_text": "Anderes\nWerkgespräche mit Studierenden der HGK Basel zur Ausstellung «Far Reach» in der Kunsthalle Basel\nStudierende des Bachelor-Studiengangs Vermittlung in Kunst und Design des Institute Arts and Design Education (IADE) gestalten am 8. und 10. Dezember 2026 zwei Werkgespräche zur aktuellen Gruppenausstellung «Far Reach» in der Kunsthalle Basel.\nDatum\n10.12.2026, 18:30–19:30 Uhr\nDurchführungsort\nKunsthalle Basel",
+      "date": "10.12.2026",
+      "location": "Basel"
     },
     {
       "name": "PodiuMINT / KI im Griff oder im Griff der KI?\nOnline-Podium",
@@ -394,6 +282,13 @@
       "raw_text": "Tagung/Kongress\nBessere Betriebe, bessere Arbeit? Alternative Gestaltung von Tieflohnarbeit in der Schweiz\n1. + 2. Februar 2027\nDie Konferenz präsentiert aktuelle Forschungsergebnisse und Praxisbeispiele zu alternativer Gestaltung von Tieflohnarbeit und diskutiert Perspektiven für die Zukunft der Arbeit in der Schweiz.\nDatum\n1.2.2027–2.2.2027\nDurchführungsort\nOlten",
       "date": "1.2.2027",
       "location": "Olten"
+    },
+    {
+      "name": "Why non-banks mat­ter for fi­nan­cial sta­bil­i­ty: From the FSB’s on­go­ing mon­i­tor­ing to pri­vate cred­it and AI\n2. Februar 2027",
+      "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/asset-liability-talk",
+      "raw_text": "Ringvorlesung\nWhy non-banks mat­ter for fi­nan­cial sta­bil­i­ty: From the FSB’s on­go­ing mon­i­tor­ing to pri­vate cred­it and AI\n2. Februar 2027\nVortrag zum Thema «Asset- und Liability-Management».\nDatum\n2.2.2027, 17:15–18:45 Uhr\nDurchführungsort\nHybrid: Basel und online",
+      "date": "2.2.2027",
+      "location": "Basel"
     },
     {
       "name": "Antrittsvorlesung von Prof. Dr. Bram Stieltjes",
@@ -566,7 +461,7 @@
     {
       "name": "8. Fachtagung Sozialplanung und Soziale Arbeit",
       "url": "https://www.fhnw.ch/de/soziale-arbeit/aktuelles/veranstaltungen/alle/tagung-sozialplaung-und-soziale_arbeit",
-      "raw_text": "Tagung/Kongress\n8. Fachtagung Sozialplanung und Soziale Arbeit\nZwischen Unsichtbarkeit und (Un-)Zuständigkeit – Jugendobdachlosigkeit in der Schweiz\nDatum\n2.6.2027\nDurchführungsort\nOlten",
+      "raw_text": "Tagung/Kongress\n8. Fachtagung Sozialplanung und Soziale Arbeit\nDie 8. Fachtagung «Sozialplanung und Soziale Arbeit» widmet sich dem Thema «Zwischen Unsichtbarkeit und (Un-)Zuständigkeit – Jugendobdachlosigkeit in der Schweiz» und findet am 2. Juni 2027 in Olten statt.\nDatum\n2.6.2027\nDurchführungsort\nOlten",
       "date": "2.6.2027",
       "location": "Olten"
     },

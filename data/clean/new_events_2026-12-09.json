@@ -1,0 +1,15 @@
+{
+  "diffed_at": "2026-12-09",
+  "baseline_count": 95,
+  "current_count": 80,
+  "new_count": 1,
+  "events": [
+    {
+      "name": "Vortrag «Ein Haus ...»",
+      "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/vortrag-ein-haus-11-11-2026",
+      "raw_text": "Vortrag «Ein Haus ...»\n‹Villa Ruba, Arnhem, The Netherlands, 2024› | Dyvik Kahlen, Porto und Palma de Mallorca\nDatum\n11.11.2026–11.12.2026, 19:00–Open End\nDurchführungsort\nBasel",
+      "date": "11.11.2026",
+      "location": "Basel"
+    }
+  ]
+}
