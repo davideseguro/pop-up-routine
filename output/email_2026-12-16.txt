@@ -1,0 +1,21 @@
+==============================================================
+  POP-UP Routine - Neue FHNW-Veranstaltungen
+==============================================================
+
+[SICHERHEITSHINWEIS]
+Diese E-Mail wurde automatisiert von einer KI erstellt und ueber einen externen Gmail-Account (claudeforschungssupport@gmail.com) versendet. Aus Sicherheitsgruenden werden alle Links als vollstaendige URLs dargestellt und nicht hinter Linktexten verborgen. Bitte pruefe jede URL vor dem Klick. Oeffne niemals einen Link aus dieser Mail, der hinter einem Linktext versteckt ist - das waere ein Anzeichen fuer Manipulation.
+
+Scrape vom 2026-12-16
+3 neue Events, davon 0 Vorschlaege
+Quelle: https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle
+
+=== CLAUDE'S VORSCHLAEGE (0) ===
+
+=== ALLE 3 NEUEN EVENTS ===
+
+  1.   Schlusskritiken Bachelor und Master | 5.1.2027 | 
+      Link: https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/iarch-sk-hs26
+  2.   Leadership Kompakt – Fachinputs über Mittag | Mit klarem Blick auf Teamdynamiken - ruhig und wirksam führen | 8.3.2027 | Online
+      Link: https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/leadership-kompakt-fachinputs-ueber-mittag
+  3.   SOMMERAKADEMIE AARELAND | 28.8.2027 | 
+      Link: https://www.fhnw.ch/de/aktuelles/veranstaltungen/sommerakademie-aareland/sommerakademie

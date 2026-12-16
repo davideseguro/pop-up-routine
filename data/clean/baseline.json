@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-09",
+  "scraped_at": "2026-12-16",
   "source_url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle",
-  "count": 80,
+  "count": 73,
   "events": [
     {
       "name": "Zu Hauptinhalt springen",
@@ -60,20 +60,6 @@
       "location": ""
     },
     {
-      "name": "H.E.I. Campus - Soundwalk\nTemporäre Ausstellung",
-      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/h-e-i-campus-soundwalk",
-      "raw_text": "Ausstellung/Präsentation\nH.E.I. Campus - Soundwalk\nTemporäre Ausstellung\nEin interaktiver Klangspaziergang auf dem Campus Musik-Akademie Basel.\nDatum\n12.10.2026–14.12.2026, 13:00–18:15 Uhr\nDurchführungsort\nMusik-Akademie Basel",
-      "date": "12.10.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Vortrag «Ein Haus ...»",
-      "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/vortrag-ein-haus-11-11-2026",
-      "raw_text": "Vortrag «Ein Haus ...»\n‹Villa Ruba, Arnhem, The Netherlands, 2024› | Dyvik Kahlen, Porto und Palma de Mallorca\nDatum\n11.11.2026–11.12.2026, 19:00–Open End\nDurchführungsort\nBasel",
-      "date": "11.11.2026",
-      "location": "Basel"
-    },
-    {
       "name": "Musik im Advent Muttenz 2026",
       "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/musik-im-advent-muttenz-2026",
       "raw_text": "Konzert\nMusik im Advent Muttenz 2026\nAnkommen, Innehalten & Verweilen über Mittag\nDatum\n30.11.2026–18.12.2026\nDurchführungsort\nMuttenz",
@@ -95,67 +81,11 @@
       "location": "Olten"
     },
     {
-      "name": "Forschungsseminar: Vortrag von Dr. rer. medic. Iris Schulz",
-      "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/forensic-genetics-research-projects",
-      "raw_text": "Workshop/Seminar\nForschungsseminar: Vortrag von Dr. rer. medic. Iris Schulz\nForensische Genetik und Forschungsprojekte - Dr. rer. medic. Iris Schulz, Leiterin der Abteilung für forensische Genetik, Institut für Rechtsmedizin Basel\nDatum\n9.12.2026, 12:30–13:15 Uhr\nDurchführungsort\nHörsaal 02.S.21, Campus Muttenz",
-      "date": "9.12.2026",
-      "location": "Muttenz"
-    },
-    {
-      "name": "Art in Conflict: Wenn Information zur Waffe wird",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/art-in-conflict-wenn-information-zur-waffe-wird",
-      "raw_text": "Anderes\nArt in Conflict: Wenn Information zur Waffe wird\nIn der von der Mediathek der HGK Basel mitveranstalteten Gesprächsreihe «Art in Conflict» diskutieren am 9. Dezember 2026 die !Mediengruppe Bitnik und Karena Avedissian über Desinformation und digitale Propaganda.\nDatum\n9.12.2026, 17:30–19:00 Uhr\nDurchführungsort\nTheaterhaus Gessnerallee, Zürich",
-      "date": "9.12.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Beethoven-Akademie XI: Kammermusik\nWorkshops mit Ossian's Dream",
-      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/beethoven-akademie-xi",
-      "raw_text": "Workshop/Seminar\nBeethoven-Akademie XI: Kammermusik\nWorkshops mit Ossian's Dream\n10. Dezember 2026, Workshop zu quellenbasierten Arbeitsweisen für Kammermusikensembles. Mit dem Ensemble Ossian's Dream.\nDatum\n10.12.2026, 10:00–15:30 Uhr\nDurchführungsort\nStudio Eckenstein / Akademie-Zimmer",
-      "date": "10.12.2026",
-      "location": ""
-    },
-    {
-      "name": "Bibliothek FHNW. Im Fokus.\nZotero: Mehr als nur Literaturverwaltung – für weniger Zeitaufwand",
-      "url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle/bibliothek-fhnw-im-fokus",
-      "raw_text": "Anderes\nBibliothek FHNW. Im Fokus.\nZotero: Mehr als nur Literaturverwaltung – für weniger Zeitaufwand\nSie möchten Ihre Recherche effektiv gestalten, schnell und einfach Literatur zitieren oder KI-Tools für Ihr Studium oder den Arbeitsalltag nutzen?\nDatum\n10.12.2026, 12:15–12:45 Uhr\nDurchführungsort\nOnline",
-      "date": "10.12.2026",
-      "location": "Online"
-    },
-    {
-      "name": "Werkgespräche mit Studierenden der HGK Basel zur Ausstellung «Far Reach» in der Kunsthalle Basel",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/werkgespraeche-mit-studierenden-der-hgk-basel-zur-ausstellung-far-reach-in-der-kunsthalle-basel",
-      "raw_text": "Anderes\nWerkgespräche mit Studierenden der HGK Basel zur Ausstellung «Far Reach» in der Kunsthalle Basel\nStudierende des Bachelor-Studiengangs Vermittlung in Kunst und Design des Institute Arts and Design Education (IADE) gestalten am 8. und 10. Dezember 2026 zwei Werkgespräche zur aktuellen Gruppenausstellung «Far Reach» in der Kunsthalle Basel.\nDatum\n10.12.2026, 18:30–19:30 Uhr\nDurchführungsort\nKunsthalle Basel",
-      "date": "10.12.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "PodiuMINT / KI im Griff oder im Griff der KI?\nOnline-Podium",
-      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/ki-im-griff-oder-im-griff-der-ki-die-rolle-von-ki-in-der-aus-und-weiterbildung-von-mint-lehrpersonen",
-      "raw_text": "Anderes\nPodiuMINT / KI im Griff oder im Griff der KI?\nOnline-Podium\nMit Prof. Dr. Lucio Negrini und Prof. Dr. Dennis Komm\nDatum\n11.12.2026, 11:00–12:00 Uhr\nDurchführungsort\nOnline",
-      "date": "11.12.2026",
-      "location": "Online"
-    },
-    {
       "name": "Flumen: Videoprojektion von Dirk Koy auf dem Messeplatz in Basel",
       "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/flumen-videoprojektion-von-dirk-koy-auf-dem-messeplatz-in-basel",
       "raw_text": "Ausstellung/Präsentation\nFlumen: Videoprojektion von Dirk Koy auf dem Messeplatz in Basel\nDer Künstler Dirk Koy, Dozent am Institute Digital Communication Environments (IDCE) der HGK Basel, präsentiert vom 12. Dezember 2026 bis 22. Januar 2027 mit «Flumen» eine grossformatige Videoprojektion auf dem Messeplatz in Basel.\nDatum\n12.12.2026–22.1.2027\nDurchführungsort\nMesse Basel, Halle 2",
       "date": "12.12.2026",
       "location": "Basel"
-    },
-    {
-      "name": "Singen im Advent",
-      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/singen-im-advent",
-      "raw_text": "Konzert\nSingen im Advent\nZum zweiten Mal singen 500 Kinder in der Trafohalle – und wir freuen uns besonders, dass Studierende der ersten Ausgabe nun als Lehrpersonen mit ihren eigenen Klassen dabei sind.\nDatum\n14.12.2026–15.12.2026\nDurchführungsort\nBaden",
-      "date": "14.12.2026",
-      "location": ""
-    },
-    {
-      "name": "Menschen stärken, Organisationen entwickeln, Innovation voranbringen – Psychologie wirkt\nPsychologie kompakt – online mit Prof. Dr. Dörte Resch",
-      "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/menschen-staerken-organisationen",
-      "raw_text": "Ringvorlesung\nMenschen stärken, Organisationen entwickeln, Innovation voranbringen – Psychologie wirkt\nPsychologie kompakt – online mit Prof. Dr. Dörte Resch\nPsychologie kompakt – online mit Prof. Dr. Dörte Resch\nDatum\n15.12.2026, 12:00–13:00 Uhr\nDurchführungsort\nOnline",
-      "date": "15.12.2026",
-      "location": "Online"
     },
     {
       "name": "Forschungsseminar: Vortrag von Dr. Aurélien Bigot",
@@ -172,9 +102,9 @@
       "location": "Basel"
     },
     {
-      "name": "Beethoven-Akademie XII: Tempo, Metronom und Rezitativ\nVortrag und Workshop mit Amandine Beyer und Marten Noorduin",
+      "name": "Beethoven-Akademie XII: Tempo, Metronom und Rezitativ\nWorkshop mit Marten Noorduin",
       "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/beethoven-akademie-xii",
-      "raw_text": "Workshop/Seminar\nBeethoven-Akademie XII: Tempo, Metronom und Rezitativ\nVortrag und Workshop mit Amandine Beyer und Marten Noorduin\n17. Dezember 2026, Vorträge und Workshops zu Tempo, Metronom und Rezitativ bei Beethoven. Mit Kai Köpp und Marten Noorduin.\nDatum\n17.12.2026, 10:00–13:00 Uhr\nDurchführungsort\nStudio Eckenstein",
+      "raw_text": "Workshop/Seminar\nBeethoven-Akademie XII: Tempo, Metronom und Rezitativ\nWorkshop mit Marten Noorduin\n17. Dezember 2026, Vorträge und Workshops zu Tempo, Metronom und Rezitativ bei Beethoven. Mit Kai Köpp und Marten Noorduin.\nDatum\n17.12.2026, 14:30–17:00 Uhr\nDurchführungsort\nStudio Eckenstein",
       "date": "17.12.2026",
       "location": ""
     },
@@ -211,6 +141,13 @@
       "url": "https://www.fhnw.ch/de/technik-umwelt/aktuelles/veranstaltungen/alle/wingwomen-stammtisch",
       "raw_text": "Anderes\nWINGWOMEN Stammtisch\n18.12.2026\nFür alle Frauen im WIng-Studium, im Beruf oder mit Interesse am Studium. Treffen, austauschen, vernetzen.\nDatum\n18.12.2026, 18:15–Open End\nDurchführungsort\nCafeteria im Hallergebäude (1. Stock)",
       "date": "18.12.2026",
+      "location": ""
+    },
+    {
+      "name": "Schlusskritiken Bachelor und Master",
+      "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/iarch-sk-hs26",
+      "raw_text": "Ausstellung/Präsentation\nSchlusskritiken Bachelor und Master\nVom 5. bis 7. Januar 2027 finden am Institut Architektur die Schlusskritiken des Herbstsemesters HS26 statt, die sich inhaltlich dem Jahresthema «Staying Cool» widmen. Angesichts der globalen klimatischen Veränderungen und der steigenden Temperaturen in der Schweiz gewinnt die Auseinandersetzung mit klimaadaptiver Architektur zunehmend an Bedeutung. So werden Entwürfe präsentiert, die das transformative Potenzial für ein neues ökologisches und soziales Gleichgewicht ausloten und dabei tradierte Methoden mit innovativen Technologien verbinden. Bachelor- und Masterstudierende zeigen anhand ihrer Projekte, wie eine zukunftsfähige, inklusive und klimaresiliente Architektur aussehen könnte.\nDatum\n5.1.2027–7.1.2027",
+      "date": "5.1.2027",
       "location": ""
     },
     {
@@ -352,6 +289,13 @@
       "raw_text": "Anderes\nWINGWOMEN Austausch: Frauen und Hormone\n4.3.2027\nFür alle Frauen im WIng-Studium, im Beruf oder mit Interesse am Studium. Treffen, austauschen, vernetzen.\nDatum\n4.3.2027, 18:30–21:00 Uhr\nDurchführungsort\nRaum 5.0B16, Brugg-Windisch",
       "date": "4.3.2027",
       "location": "Brugg-Windisch"
+    },
+    {
+      "name": "Leadership Kompakt – Fachinputs über Mittag\nMit klarem Blick auf Teamdynamiken - ruhig und wirksam führen",
+      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/leadership-kompakt-fachinputs-ueber-mittag",
+      "raw_text": "Workshop/Seminar\nLeadership Kompakt – Fachinputs über Mittag\nMit klarem Blick auf Teamdynamiken - ruhig und wirksam führen\nKurz über Mittag einloggen, neue Inputs mitnehmen und Führung weiterdenken. Unsere kompakten Online Fachinputs bringen neue Perspektiven, Erkenntnisse aus Forschung und Praxis sowie konkrete Ideen für ihren Führungsalltag.\nDatum\n8.3.2027, 12:15–12:45 Uhr\nDurchführungsort\nOnline via Teams",
+      "date": "8.3.2027",
+      "location": "Online"
     },
     {
       "name": "Microplastics.ch - Fachtagung zu Mikroplastik\nTeilnahme als Besucherin/Besucher",
@@ -513,6 +457,13 @@
       "raw_text": "Ringvorlesung\nEigenverantwortung: Wie wir sie fördern, ohne sie einzufordern\nPsychologie kompakt – online mit Dr. Janna Küllenberg\nPsychologie kompakt – online mit Dr. Janna Küllenberg\nDatum\n17.8.2027, 12:00–13:00 Uhr\nDurchführungsort\nOnline",
       "date": "17.8.2027",
       "location": "Online"
+    },
+    {
+      "name": "SOMMERAKADEMIE AARELAND",
+      "url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/sommerakademie-aareland/sommerakademie",
+      "raw_text": "Workshop/Seminar\nSOMMERAKADEMIE AARELAND\nDie SOMMERAKADEMIE ist ein Format der Nachwuchsförderung für die Raumentwicklung.\nDatum\n28.8.2027–4.9.2027\nDurchführungsort\nAareLand",
+      "date": "28.8.2027",
+      "location": ""
     },
     {
       "name": "Bessere Personalauswahl mit KI – was steckt hinter dem Hype?\nPsychologie kompakt – online mit Dr. Silvan Winkler",

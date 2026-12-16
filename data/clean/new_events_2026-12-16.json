@@ -1,0 +1,29 @@
+{
+  "diffed_at": "2026-12-16",
+  "baseline_count": 80,
+  "current_count": 73,
+  "new_count": 3,
+  "events": [
+    {
+      "name": "Schlusskritiken Bachelor und Master",
+      "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/iarch-sk-hs26",
+      "raw_text": "Ausstellung/Präsentation\nSchlusskritiken Bachelor und Master\nVom 5. bis 7. Januar 2027 finden am Institut Architektur die Schlusskritiken des Herbstsemesters HS26 statt, die sich inhaltlich dem Jahresthema «Staying Cool» widmen. Angesichts der globalen klimatischen Veränderungen und der steigenden Temperaturen in der Schweiz gewinnt die Auseinandersetzung mit klimaadaptiver Architektur zunehmend an Bedeutung. So werden Entwürfe präsentiert, die das transformative Potenzial für ein neues ökologisches und soziales Gleichgewicht ausloten und dabei tradierte Methoden mit innovativen Technologien verbinden. Bachelor- und Masterstudierende zeigen anhand ihrer Projekte, wie eine zukunftsfähige, inklusive und klimaresiliente Architektur aussehen könnte.\nDatum\n5.1.2027–7.1.2027",
+      "date": "5.1.2027",
+      "location": ""
+    },
+    {
+      "name": "Leadership Kompakt – Fachinputs über Mittag\nMit klarem Blick auf Teamdynamiken - ruhig und wirksam führen",
+      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/leadership-kompakt-fachinputs-ueber-mittag",
+      "raw_text": "Workshop/Seminar\nLeadership Kompakt – Fachinputs über Mittag\nMit klarem Blick auf Teamdynamiken - ruhig und wirksam führen\nKurz über Mittag einloggen, neue Inputs mitnehmen und Führung weiterdenken. Unsere kompakten Online Fachinputs bringen neue Perspektiven, Erkenntnisse aus Forschung und Praxis sowie konkrete Ideen für ihren Führungsalltag.\nDatum\n8.3.2027, 12:15–12:45 Uhr\nDurchführungsort\nOnline via Teams",
+      "date": "8.3.2027",
+      "location": "Online"
+    },
+    {
+      "name": "SOMMERAKADEMIE AARELAND",
+      "url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/sommerakademie-aareland/sommerakademie",
+      "raw_text": "Workshop/Seminar\nSOMMERAKADEMIE AARELAND\nDie SOMMERAKADEMIE ist ein Format der Nachwuchsförderung für die Raumentwicklung.\nDatum\n28.8.2027–4.9.2027\nDurchführungsort\nAareLand",
+      "date": "28.8.2027",
+      "location": ""
+    }
+  ]
+}
