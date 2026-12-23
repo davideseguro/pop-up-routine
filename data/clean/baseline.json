@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-16",
+  "scraped_at": "2026-12-23",
   "source_url": "https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle",
-  "count": 73,
+  "count": 70,
   "events": [
     {
       "name": "Zu Hauptinhalt springen",
@@ -60,25 +60,11 @@
       "location": ""
     },
     {
-      "name": "Musik im Advent Muttenz 2026",
-      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/musik-im-advent-muttenz-2026",
-      "raw_text": "Konzert\nMusik im Advent Muttenz 2026\nAnkommen, Innehalten & Verweilen über Mittag\nDatum\n30.11.2026–18.12.2026\nDurchführungsort\nMuttenz",
-      "date": "30.11.2026",
-      "location": "Muttenz"
-    },
-    {
       "name": "Ausstellung ‹Material matters: Schöner dämmen›",
       "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/schoener-daemmen",
       "raw_text": "Ausstellung/Präsentation\nAusstellung ‹Material matters: Schöner dämmen›\nDie zweite Ausstellung widmet sich einem Material, das überall präsent ist, aber selten grosse Aufmerksamkeit erhält: dem Dämmstoff.\nDatum\n1.12.2026–15.9.2027\nDurchführungsort\nCampus Muttenz",
       "date": "1.12.2026",
       "location": "Muttenz"
-    },
-    {
-      "name": "Musik im Advent in Olten 2026",
-      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/musik-im-advent-2026-olten",
-      "raw_text": "Konzert\nMusik im Advent in Olten 2026\nAnkommen, Innehalten & Verweilen über Mittag\nDatum\n7.12.2026–17.12.2026\nDurchführungsort\nOlten",
-      "date": "7.12.2026",
-      "location": "Olten"
     },
     {
       "name": "Flumen: Videoprojektion von Dirk Koy auf dem Messeplatz in Basel",
@@ -88,41 +74,6 @@
       "location": "Basel"
     },
     {
-      "name": "Forschungsseminar: Vortrag von Dr. Aurélien Bigot",
-      "url": "https://www.fhnw.ch/de/life-sciences/aktuelles/veranstaltungen/alle/von-nikotin-bis-zu-spinnenpeptiden",
-      "raw_text": "Workshop/Seminar\nForschungsseminar: Vortrag von Dr. Aurélien Bigot\nVon Nikotin bis zu Spinnenpeptiden: Eine gemeinsame Forschungsreise, die auf den nikotinischen Rezeptor von Insekten abzielt und sowohl kleinmolekulare Wirkstoffe als auch Peptide einbezieht - Dr. Aurélien Bigot, Syngenta Biologicals, Leiter des Bereichs Neue Technologien, Forschung im Bereich Bioprodukte\nDatum\n16.12.2026, 12:30–13:15 Uhr\nDurchführungsort\nHörsaal 02.S.21, Campus Muttenz",
-      "date": "16.12.2026",
-      "location": "Muttenz"
-    },
-    {
-      "name": "Building Vessels: IXDM Lab Days 2026 zu Solidarität und Transformation",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/building-vessels-ixdm-lab-days-2026-zu-solidaritaet-und-transformation",
-      "raw_text": "Tagung/Kongress\nBuilding Vessels: IXDM Lab Days 2026 zu Solidarität und Transformation\nDas HyperWerk und das Critical Media Lab am Institute Experimental Design and Media Cultures (IXDM) der HGK Basel laden am 16./17. Dezember 2026 zu den IXDM Lab Days unter dem Titel «Building Vessels – Halting Social Erosion» ein.\nDatum\n16.12.2026–17.12.2026\nDurchführungsort\nHGK Basel, Critical Media Lab",
-      "date": "16.12.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Beethoven-Akademie XII: Tempo, Metronom und Rezitativ\nWorkshop mit Marten Noorduin",
-      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/beethoven-akademie-xii",
-      "raw_text": "Workshop/Seminar\nBeethoven-Akademie XII: Tempo, Metronom und Rezitativ\nWorkshop mit Marten Noorduin\n17. Dezember 2026, Vorträge und Workshops zu Tempo, Metronom und Rezitativ bei Beethoven. Mit Kai Köpp und Marten Noorduin.\nDatum\n17.12.2026, 14:30–17:00 Uhr\nDurchführungsort\nStudio Eckenstein",
-      "date": "17.12.2026",
-      "location": ""
-    },
-    {
-      "name": "Programm der Art Taaalkssss im Herbstsemester 2026\nAndrea Queralt",
-      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/programm-der-art-taaalkssss-im-herbstsemester-2026",
-      "raw_text": "Anderes\nProgramm der Art Taaalkssss im Herbstsemester 2026\nAndrea Queralt\nDas Programm der Art Taaalkssss des Institute Art Gender Nature (IAGN) der HGK Basel umfasst im Herbstsemester 2026 eine Reihe von Keynotes von internationalen Referent:innen aus der Welt der Kunst.\nDatum\n17.12.2026, 17:00–Open End\nDurchführungsort\nHGK Basel, Aula",
-      "date": "17.12.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "Fiasko\nEin Abend zum Kennenlernen (Arbeitstitel)",
-      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/fiasko",
-      "raw_text": "Anderes\nFiasko\nEin Abend zum Kennenlernen (Arbeitstitel)\nEin Abend zum Kennenlernen (Arbeitstitel)\nDatum\n17.12.2026, 19:00–20:00 Uhr\nDurchführungsort\nMuttenz",
-      "date": "17.12.2026",
-      "location": "Muttenz"
-    },
-    {
       "name": "Meadow: Naomé Nazire Tahmaz und Max Zbinden im Kunstraum DOCK in Basel",
       "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/meadow-naome-nazire-tahmaz-und-max-zbinden-im-kunstraum-dock-in-basel",
       "raw_text": "Ausstellung/Präsentation\nMeadow: Naomé Nazire Tahmaz und Max Zbinden im Kunstraum DOCK in Basel\nNaomé Nazire Tahmaz und Max Zbinden, Studierende im Bachelor-Studiengang Bildende Kunst des Institute Art Gender Nature (IAGN) der HGK Basel, präsentieren vom 18. Dezember 2026 bis 22. Januar 2027 die Ausstellung «Meadow» im Kunstraum DOCK in Basel.\nDatum\n18.12.2026–22.1.2027\nDurchführungsort\nDOCK, Basel",
@@ -130,25 +81,18 @@
       "location": "Basel"
     },
     {
-      "name": "Release und Plattentaufe von «Seil Sounds»\nRelease und Plattentaufe",
-      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/plattentaufe-seil-sounds",
-      "raw_text": "Ausstellung/Präsentation\nRelease und Plattentaufe von «Seil Sounds»\nRelease und Plattentaufe\n18. Dezember 2026 Release und Plattentaufe von «Seil Sounds» mit Martina Lussi, Flo Kaufmann und Michel Roth.\nDatum\n18.12.2026, 18:00–20:00 Uhr\nDurchführungsort\nPlattfon Records Basel",
-      "date": "18.12.2026",
-      "location": "Basel"
-    },
-    {
-      "name": "WINGWOMEN Stammtisch\n18.12.2026",
-      "url": "https://www.fhnw.ch/de/technik-umwelt/aktuelles/veranstaltungen/alle/wingwomen-stammtisch",
-      "raw_text": "Anderes\nWINGWOMEN Stammtisch\n18.12.2026\nFür alle Frauen im WIng-Studium, im Beruf oder mit Interesse am Studium. Treffen, austauschen, vernetzen.\nDatum\n18.12.2026, 18:15–Open End\nDurchführungsort\nCafeteria im Hallergebäude (1. Stock)",
-      "date": "18.12.2026",
-      "location": ""
-    },
-    {
       "name": "Schlusskritiken Bachelor und Master",
       "url": "https://www.fhnw.ch/de/architektur-bau-geomatik/aktuelles/veranstaltungen/alle/iarch-sk-hs26",
       "raw_text": "Ausstellung/Präsentation\nSchlusskritiken Bachelor und Master\nVom 5. bis 7. Januar 2027 finden am Institut Architektur die Schlusskritiken des Herbstsemesters HS26 statt, die sich inhaltlich dem Jahresthema «Staying Cool» widmen. Angesichts der globalen klimatischen Veränderungen und der steigenden Temperaturen in der Schweiz gewinnt die Auseinandersetzung mit klimaadaptiver Architektur zunehmend an Bedeutung. So werden Entwürfe präsentiert, die das transformative Potenzial für ein neues ökologisches und soziales Gleichgewicht ausloten und dabei tradierte Methoden mit innovativen Technologien verbinden. Bachelor- und Masterstudierende zeigen anhand ihrer Projekte, wie eine zukunftsfähige, inklusive und klimaresiliente Architektur aussehen könnte.\nDatum\n5.1.2027–7.1.2027",
       "date": "5.1.2027",
       "location": ""
+    },
+    {
+      "name": "Programm der Art Taaalkssss im Herbstsemester 2026\nMira M. Yang",
+      "url": "https://www.fhnw.ch/de/gestaltung-kunst/aktuelles/veranstaltungen/alle/programm-der-art-taaalkssss-im-herbstsemester-2026",
+      "raw_text": "Anderes\nProgramm der Art Taaalkssss im Herbstsemester 2026\nMira M. Yang\nDas Programm der Art Taaalkssss des Institute Art Gender Nature (IAGN) der HGK Basel umfasst im Herbstsemester 2026 eine Reihe von Keynotes von internationalen Referent:innen aus der Welt der Kunst.\nDatum\n7.1.2027, 17:00–Open End\nDurchführungsort\nHGK Basel, Aula",
+      "date": "7.1.2027",
+      "location": "Basel"
     },
     {
       "name": "Führung im KI-Zeitalter: Zusammenarbeit von Mensch und Maschine zukunftsfähig gestalten\nPsychologie kompakt – online mit Prof. Dr. Raphael Boemelburg",
@@ -200,11 +144,25 @@
       "location": "Basel"
     },
     {
+      "name": "AI Super-Prompts: Mehr aus ChatGPT, Claude & Co. herausholen\n25. Januar 2027",
+      "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/ai-super-prompts",
+      "raw_text": "Anderes\nAI Super-Prompts: Mehr aus ChatGPT, Claude & Co. herausholen\n25. Januar 2027\nHolen Sie mehr aus ChatGPT, Claude und Co. heraus und erzielen Sie mit modernen Prompting-Techniken bessere Ergebnisse.\nDatum\n25.1.2027, 17:00–18:00 Uhr\nDurchführungsort\nOnline",
+      "date": "25.1.2027",
+      "location": "Online"
+    },
+    {
       "name": "Tagung Gruppendynamik & Soziale Arbeit",
       "url": "https://www.fhnw.ch/de/soziale-arbeit/aktuelles/veranstaltungen/alle/tagung-gruppendynamik-soziale-arbeit",
       "raw_text": "Tagung/Kongress\nTagung Gruppendynamik & Soziale Arbeit\n«Dann nimm’s doch persönlich – Emotionen und Gefühle in der professionellen Beziehungsgestaltung der Sozialen Arbeit» ist Thema der Tagung Gruppendynamik und Soziale Arbeit, die am 28.-29. Januar 2027 in Muttenz stattfindet.\nDatum\n28.1.2027–29.1.2027, 09:00–13:00 Uhr\nDurchführungsort\nMuttenz",
       "date": "28.1.2027",
       "location": "Muttenz"
+    },
+    {
+      "name": "Global Game Jam 2027 an der FHNW in Basel\nGlobal Game Jam 2027",
+      "url": "https://www.fhnw.ch/de/informatik/aktuelles/veranstaltungen/alle/global-game-jam",
+      "raw_text": "Workshop/Seminar\nGlobal Game Jam 2027 an der FHNW in Basel\nGlobal Game Jam 2027\nEntwickle dein eigenes Spiel in 48 Stunden!\nDatum\n29.1.2027–31.1.2027, 17:00–20:00 Uhr\nDurchführungsort\nBasel",
+      "date": "29.1.2027",
+      "location": "Basel"
     },
     {
       "name": "Dämmerlicht",
@@ -235,6 +193,13 @@
       "location": "Muttenz"
     },
     {
+      "name": "Pimp your LinkedIn Profile\n8. Februar 2027",
+      "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/pimp-your-linkedin-profile",
+      "raw_text": "Anderes\nPimp your LinkedIn Profile\n8. Februar 2027\nOptimieren Sie Ihr LinkedIn-Profil mit gezielten Tipps und KI-Unterstützung für einen professionellen Auftritt und mehr Sichtbarkeit.\nDatum\n8.2.2027, 17:00–18:00 Uhr\nDurchführungsort\nOnline",
+      "date": "8.2.2027",
+      "location": "Online"
+    },
+    {
       "name": "Umgang mit Stress: Zwischen gesunder Bewältigung und Selbstgefährdung\nPsychologie kompakt – online mit Prof. Dr. Andreas Krause",
       "url": "https://www.fhnw.ch/de/psychologie/aktuelles/veranstaltungen/alle/psychologie-kompakt-online/umgang-mit-stress",
       "raw_text": "Ringvorlesung\nUmgang mit Stress: Zwischen gesunder Bewältigung und Selbstgefährdung\nPsychologie kompakt – online mit Prof. Dr. Andreas Krause\nPsychologie kompakt – online mit Prof. Dr. Andreas Krause\nDatum\n16.2.2027, 12:00–13:00 Uhr\nDurchführungsort\nOnline",
@@ -251,7 +216,7 @@
     {
       "name": "Netzwerkveranstaltung BSLB: KI in der Beratung - Werkzeug, Störfaktor oder Gamechanger?\n23. Februar 2027",
       "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/ki-in-der-beratung",
-      "raw_text": "Anderes\nNetzwerkveranstaltung BSLB: KI in der Beratung - Werkzeug, Störfaktor oder Gamechanger?\n23. Februar 2027\nKünstliche Intelligenz verändert die Berufs-, Studien- und Laufbahnberatung. Doch was bedeutet das für Beratung und Ratsuchende?\nDatum\n23.2.2027, 17:15–20:00 Uhr\nDurchführungsort\nOlten",
+      "raw_text": "Tagung/Kongress\nNetzwerkveranstaltung BSLB: KI in der Beratung - Werkzeug, Störfaktor oder Gamechanger?\n23. Februar 2027\nKünstliche Intelligenz verändert die Berufs-, Studien- und Laufbahnberatung. Doch was bedeutet das für Beratung und Ratsuchende?\nDatum\n23.2.2027, 17:15–20:00 Uhr\nDurchführungsort\nOlten",
       "date": "23.2.2027",
       "location": "Olten"
     },
@@ -324,6 +289,13 @@
       "raw_text": "Ringvorlesung\nChancen und Risiken neuer Technologien – und die Rolle des Menschen\nPsychologie kompakt – online mit Dr. Jonas Brüngger\nPsychologie kompakt – online mit Dr. Jonas Brüngger\nDatum\n16.3.2027, 12:00–13:00 Uhr\nDurchführungsort\nOnline",
       "date": "16.3.2027",
       "location": "Online"
+    },
+    {
+      "name": "Roberta – Lernen mit Robotern\nRoberta – Lernen mit Robotern",
+      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/roberta-lernen-mit-robotern",
+      "raw_text": "Workshop/Seminar\nRoberta – Lernen mit Robotern\nRoberta – Lernen mit Robotern\nIn der Reihe «Education meets Innovation»\nDatum\n16.3.2027, 17:00–18:30 Uhr\nDurchführungsort\nMuttenz",
+      "date": "16.3.2027",
+      "location": "Muttenz"
     },
     {
       "name": "Netzwerktreffen Diversitätsorientierte Sprachförderung und DaZ",
@@ -478,6 +450,13 @@
       "raw_text": "Ringvorlesung\nWozu das Ganze? Zwischen Sinn und Sinnkrise bei der Arbeit\nPsychologie kompakt – online mit Doris Hofer\nPsychologie kompakt – online mit Doris Hofer\nDatum\n12.10.2027, 12:00–13:00 Uhr\nDurchführungsort\nOnline",
       "date": "12.10.2027",
       "location": "Online"
+    },
+    {
+      "name": "Symposium «Liederzyklus»",
+      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/symposium-liederzyklus-1",
+      "raw_text": "Ringvorlesung\nSymposium «Liederzyklus»\nThe Song Cycle, Past and Present. The song cycle is surely the only music genre whose precise place and date of origin is known. In April 1816, Ludwig van Beethoven composed the first-ever work designated a 'Liederkreis': An die ferne Geliebte. In both its topic - love thwarted by distance and circumstance - and in its form - a sequence of songs that make greater sense together than they would on their own - it provided a model for subsequent generations of composers. Charles Rosen described the song cycle as 'perhaps the most important of Romantic forms\", though since Beethoven there have been innumerable interpretations of what a song cycle could be or should be. The research project 'A history of the song cycle' at the Basel Academy of Music is holding a three-day conference in October 2027 to investigate this genre in its many different aspects.\nDatum\n22.10.2027–24.10.2027\nDurchführungsort\nCampus Musik-Akademie Basel",
+      "date": "22.10.2027",
+      "location": "Basel"
     },
     {
       "name": "Kontakttag 2027 - Life Sciences Career Event",

@@ -1,0 +1,25 @@
+==============================================================
+  POP-UP Routine - Neue FHNW-Veranstaltungen
+==============================================================
+
+[SICHERHEITSHINWEIS]
+Diese E-Mail wurde automatisiert von einer KI erstellt und ueber einen externen Gmail-Account (claudeforschungssupport@gmail.com) versendet. Aus Sicherheitsgruenden werden alle Links als vollstaendige URLs dargestellt und nicht hinter Linktexten verborgen. Bitte pruefe jede URL vor dem Klick. Oeffne niemals einen Link aus dieser Mail, der hinter einem Linktext versteckt ist - das waere ein Anzeichen fuer Manipulation.
+
+Scrape vom 2026-12-23
+5 neue Events, davon 0 Vorschlaege
+Quelle: https://www.fhnw.ch/de/aktuelles/veranstaltungen/alle
+
+=== CLAUDE'S VORSCHLAEGE (0) ===
+
+=== ALLE 5 NEUEN EVENTS ===
+
+  1.   AI Super-Prompts: Mehr aus ChatGPT, Claude & Co. herausholen | 25. Januar 2027 | 25.1.2027 | Online
+      Link: https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/ai-super-prompts
+  2.   Global Game Jam 2027 an der FHNW in Basel | Global Game Jam 2027 | 29.1.2027 | Basel
+      Link: https://www.fhnw.ch/de/informatik/aktuelles/veranstaltungen/alle/global-game-jam
+  3.   Pimp your LinkedIn Profile | 8. Februar 2027 | 8.2.2027 | Online
+      Link: https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/pimp-your-linkedin-profile
+  4.   Roberta – Lernen mit Robotern | Roberta – Lernen mit Robotern | 16.3.2027 | Muttenz
+      Link: https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/roberta-lernen-mit-robotern
+  5.   Symposium «Liederzyklus» | 22.10.2027 | Basel
+      Link: https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/symposium-liederzyklus-1

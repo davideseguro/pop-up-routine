@@ -1,0 +1,43 @@
+{
+  "diffed_at": "2026-12-23",
+  "baseline_count": 73,
+  "current_count": 70,
+  "new_count": 5,
+  "events": [
+    {
+      "name": "AI Super-Prompts: Mehr aus ChatGPT, Claude & Co. herausholen\n25. Januar 2027",
+      "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/ai-super-prompts",
+      "raw_text": "Anderes\nAI Super-Prompts: Mehr aus ChatGPT, Claude & Co. herausholen\n25. Januar 2027\nHolen Sie mehr aus ChatGPT, Claude und Co. heraus und erzielen Sie mit modernen Prompting-Techniken bessere Ergebnisse.\nDatum\n25.1.2027, 17:00–18:00 Uhr\nDurchführungsort\nOnline",
+      "date": "25.1.2027",
+      "location": "Online"
+    },
+    {
+      "name": "Global Game Jam 2027 an der FHNW in Basel\nGlobal Game Jam 2027",
+      "url": "https://www.fhnw.ch/de/informatik/aktuelles/veranstaltungen/alle/global-game-jam",
+      "raw_text": "Workshop/Seminar\nGlobal Game Jam 2027 an der FHNW in Basel\nGlobal Game Jam 2027\nEntwickle dein eigenes Spiel in 48 Stunden!\nDatum\n29.1.2027–31.1.2027, 17:00–20:00 Uhr\nDurchführungsort\nBasel",
+      "date": "29.1.2027",
+      "location": "Basel"
+    },
+    {
+      "name": "Pimp your LinkedIn Profile\n8. Februar 2027",
+      "url": "https://www.fhnw.ch/de/wirtschaft/aktuelles/veranstaltungen/alle/pimp-your-linkedin-profile",
+      "raw_text": "Anderes\nPimp your LinkedIn Profile\n8. Februar 2027\nOptimieren Sie Ihr LinkedIn-Profil mit gezielten Tipps und KI-Unterstützung für einen professionellen Auftritt und mehr Sichtbarkeit.\nDatum\n8.2.2027, 17:00–18:00 Uhr\nDurchführungsort\nOnline",
+      "date": "8.2.2027",
+      "location": "Online"
+    },
+    {
+      "name": "Roberta – Lernen mit Robotern\nRoberta – Lernen mit Robotern",
+      "url": "https://www.fhnw.ch/de/ph/aktuelles/veranstaltungen/alle/roberta-lernen-mit-robotern",
+      "raw_text": "Workshop/Seminar\nRoberta – Lernen mit Robotern\nRoberta – Lernen mit Robotern\nIn der Reihe «Education meets Innovation»\nDatum\n16.3.2027, 17:00–18:30 Uhr\nDurchführungsort\nMuttenz",
+      "date": "16.3.2027",
+      "location": "Muttenz"
+    },
+    {
+      "name": "Symposium «Liederzyklus»",
+      "url": "https://www.fhnw.ch/de/musik/aktuelles/veranstaltungen/alle/symposium-liederzyklus-1",
+      "raw_text": "Ringvorlesung\nSymposium «Liederzyklus»\nThe Song Cycle, Past and Present. The song cycle is surely the only music genre whose precise place and date of origin is known. In April 1816, Ludwig van Beethoven composed the first-ever work designated a 'Liederkreis': An die ferne Geliebte. In both its topic - love thwarted by distance and circumstance - and in its form - a sequence of songs that make greater sense together than they would on their own - it provided a model for subsequent generations of composers. Charles Rosen described the song cycle as 'perhaps the most important of Romantic forms\", though since Beethoven there have been innumerable interpretations of what a song cycle could be or should be. The research project 'A history of the song cycle' at the Basel Academy of Music is holding a three-day conference in October 2027 to investigate this genre in its many different aspects.\nDatum\n22.10.2027–24.10.2027\nDurchführungsort\nCampus Musik-Akademie Basel",
+      "date": "22.10.2027",
+      "location": "Basel"
+    }
+  ]
+}
